@@ -18,7 +18,7 @@ categories:
 
 带娃可比工作辛苦得多得多😅。想象一下 7x24 小时连轴转，“老板”还听不懂人话，动不动对你发脾气。一转眼八个月过去了，是时候相信孩子、学着放手了。如果有工作机会，欢迎推荐～ 
 
-[#OPENTOWORK](https://www.linkedin.com/in/henry-zhu-181191182/)
+[#OPENTOWORK](https://www.linkedin.com/in/daya0576/)
 
 
 ## 孩子

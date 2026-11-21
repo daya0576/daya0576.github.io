@@ -12,6 +12,7 @@
     "author": {
       "@type": "Person",
       "name": "{{ $.Site.Params.author.name }}",
+      "alternateName": "{{ $.Site.Params.author.alternateName }}",
       "jobTitle": "{{ $.Site.Params.seo.jobTitle }}",
       "address": {
         "@type": "PostalAddress",
@@ -19,6 +20,8 @@
       },
       "sameAs": [
         "https://github.com/{{ $.Site.Params.social.github }}",
+        "https://www.linkedin.com/in/{{ $.Site.Params.social.linkedin }}/",
+        "https://x.com/{{ $.Site.Params.social.twitter }}",
         "https://youtube.com/{{ $.Site.Params.social.youtube }}",
         "https://instagram.com/{{ $.Site.Params.social.instagram }}"
       ]
@@ -40,6 +43,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "{{ $.Site.Params.author.name }}",
+    "alternateName": "{{ $.Site.Params.author.alternateName }}",
     "url": "{{ .Permalink }}",
     "jobTitle": "{{ $.Site.Params.seo.jobTitle }}",
     "description": "{{ $.Site.Params.description }}",
@@ -49,6 +53,8 @@
     },
     "sameAs": [
       "https://github.com/{{ $.Site.Params.social.github }}",
+      "https://www.linkedin.com/in/{{ $.Site.Params.social.linkedin }}/",
+      "https://x.com/{{ $.Site.Params.social.twitter }}",
       "https://youtube.com/{{ $.Site.Params.social.youtube }}",
       "https://instagram.com/{{ $.Site.Params.social.instagram }}"
     ],
@@ -109,6 +115,9 @@
     "author": {
       "@type": "Person",
       "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ $.Site.Params.author.name }}{{ end }}",
+      {{- if not .Params.author }}
+      "alternateName": "{{ $.Site.Params.author.alternateName }}",
+      {{- end }}
       "url": "{{ $.Site.BaseURL }}"
     },
     "publisher": {
@@ -180,7 +189,7 @@
   </script>
 {{- end -}}
 
-{{- if eq .Section "about" -}}
+{{- if or (eq .Section "about") (eq .RelPermalink "/about/") -}}
   {{- /* AboutPage Schema */ -}}
   <script type="application/ld+json">
   {
@@ -198,6 +207,7 @@
     "mainEntity": {
       "@type": "Person",
       "name": "{{ $.Site.Params.author.name }}",
+      "alternateName": "{{ $.Site.Params.author.alternateName }}",
       "jobTitle": "{{ $.Site.Params.seo.jobTitle }}",
       "description": "{{ if .Description }}{{ .Description }}{{ else }}{{ .Summary | plainify }}{{ end }}",
       "address": {
@@ -206,6 +216,8 @@
       },
       "sameAs": [
         "https://github.com/{{ $.Site.Params.social.github }}",
+        "https://www.linkedin.com/in/{{ $.Site.Params.social.linkedin }}/",
+        "https://x.com/{{ $.Site.Params.social.twitter }}",
         "https://youtube.com/{{ $.Site.Params.social.youtube }}",
         "https://instagram.com/{{ $.Site.Params.social.instagram }}"
       ]
