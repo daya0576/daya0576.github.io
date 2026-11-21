@@ -98,7 +98,7 @@
   </script>
 {{- end -}}
 
-{{- if .IsPage -}}
+{{- if and .IsPage (ne .Section "about") (ne .RelPermalink "/about/") -}}
   {{- /* Article Schema for Blog Posts */ -}}
   <script type="application/ld+json">
   {
@@ -170,16 +170,18 @@
           "position": 1,
           "name": "{{ $.Site.Title }}",
           "item": "{{ $.Site.BaseURL }}"
-        },
-        {
+        }
+        {{- if .Section -}}
+        ,{
           "@type": "ListItem",
           "position": 2,
           "name": "{{ .Section | humanize }}",
-          "item": "{{ $.Site.BaseURL }}{{ .Section }}/"
-        },
-        {
+          "item": "{{ if .CurrentSection }}{{ .CurrentSection.Permalink }}{{ else }}{{ $.Site.BaseURL }}{{ .Section }}/{{ end }}"
+        }
+        {{- end -}}
+        ,{
           "@type": "ListItem",
-          "position": 3,
+          "position": {{ if .Section }}3{{ else }}2{{ end }},
           "name": "{{ .Title }}",
           "item": "{{ .Permalink }}"
         }
@@ -297,7 +299,7 @@
         "@type": "ListItem",
         "position": 2,
         "name": "{{ .Section | humanize }}",
-        "item": "{{ $.Site.BaseURL }}{{ .Section }}/"
+        "item": "{{ if .CurrentSection }}{{ .CurrentSection.Permalink }}{{ else }}{{ $.Site.BaseURL }}{{ .Section }}/{{ end }}"
       }
       {{- end -}}
       {{- if .IsPage -}}
