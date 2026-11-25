@@ -45,6 +45,7 @@ enableRobotsTXT = true
   # SEO and Social Media
   [params.author]
     name = "Henry Zhu"
+    alternateName = "daya0576"
     email = "daya0576@gmail.com"
     github = "daya0576"
     youtube = "@daya0576"
@@ -55,7 +56,7 @@ enableRobotsTXT = true
     github = "daya0576"
     youtube = "@daya0576"
     instagram = "daya0576"
-    linkedin = "henry-zhu-181191182"
+    linkedin = "daya0576"
   
   # SEO settings
   [params.seo]

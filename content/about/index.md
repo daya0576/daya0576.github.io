@@ -56,6 +56,7 @@ A：旅居的生活，做自己感兴趣的事，顺便养活自己。
 
 ## 自用好物推荐
 - [搬瓦工 BandwagonHost](https://bandwagonhost.com/aff.php?aff=85482)：稳定的 VPS（referral 链接）
+- [Cambly](https://www.camb.ly/s/DR7CK)：英语外教口语练习（referral 链接，多送 10 分钟课）
 
 ## 博客更新
 - 20241117 从 Hexo 迁移到 Hugo，主题切换为 nostyleplease
