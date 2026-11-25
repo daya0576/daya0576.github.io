@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codemode: Pipes for MCP</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --text: #24292f; --muted: #8a8f98; --border: #e2ded5;
+    --accent: #c2410c; --code-bg: #0d1117; --code: #e6edf3;
+    --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #1b1b1b; overflow: hidden; }
+  .stage {
+    position: absolute; top: 50%; left: 50%;
+    width: 1920px; height: 1080px;
+    transform: translate(-50%, -50%) scale(var(--scale, 1));
+    background: var(--bg); color: var(--text); font-family: var(--sans);
+    padding: 110px 140px 90px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  h1 { font-size: 84px; font-weight: 700; letter-spacing: -.01em; }
+  h1 .pipe { font-family: var(--mono); color: var(--accent); }
+
+  .compare { display: grid; grid-template-columns: auto 1fr; gap: 0 48px; }
+  .head { font-family: var(--mono); font-size: 28px; color: var(--muted); margin-bottom: 20px; }
+  .col {
+    background: var(--code-bg); color: var(--code);
+    font-family: var(--mono); font-size: 40px; line-height: 1.9;
+    padding: 36px 44px; white-space: pre;
+  }
+  .op { color: #ff7b72; font-weight: 700; }
+  .f { color: #d2a8ff; }
+  .s { color: #a5d6ff; }
+  .c { color: #8b949e; }
+  .h { color: #ffa657; font-weight: 700; }
+  .step {
+    display: inline-block; width: 100%;
+    border-bottom: 1px dashed #30363d; padding-bottom: 12px; margin-bottom: 12px;
+  }
+
+  .without {
+    font-size: 34px; color: var(--muted);
+    border-top: 1px solid var(--border); padding-top: 36px;
+  }
+  .without b { color: var(--text); }
+  .without div + div { margin-top: 10px; }
+  .without .good { color: var(--accent); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <h1>Codemode: Pipes for MCP <span class="pipe">|</span></h1>
+
+  <div class="compare">
+    <div>
+      <div class="head">CLI</div>
+<div class="col"><span class="step">slack --help</span>
+slack history dev
+<span class="op">|</span> grep bug
+<span class="op">|</span> head -5</div>
+    </div>
+    <div>
+      <div class="head">Codemode</div>
+<div class="col"><span class="step"><span class="op">await</span> <span class="h">searchTools</span>(<span class="s">"slack"</span>)</span>
+(<span class="op">await</span> tools.<span class="f">mcp__slack__history</span>(<span class="s">"dev"</span>))
+  <span class="op">.</span><span class="f">filter</span>(m =&gt; m.text.<span class="f">includes</span>(<span class="s">"bug"</span>))
+  <span class="op">.</span><span class="f">slice</span>(0, 5)</div>
+    </div>
+  </div>
+
+  <div class="without">
+    <div>Plain MCP: <b>every Slack tool definition + 100 messages in context</b></div>
+    <div>Codemode: <span class="good">1 tool found on demand, LLM sees only 5 messages</span></div>
+  </div>
+
+</div>
+<script>
+  const fit = () => document.getElementById('stage').style.setProperty(
+    '--scale', Math.min(innerWidth / 1920, innerHeight / 1080));
+  addEventListener('resize', fit); fit();
+  addEventListener('keydown', e => { if (e.key === 'f') document.documentElement.requestFullscreen?.(); });
+</script>
+</body>
+</html>

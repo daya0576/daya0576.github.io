@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pi: Minimal &amp; Extensible</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --text: #24292f; --muted: #8a8f98; --border: #e2ded5;
+    --accent: #c2410c; --accent-soft: #fde7d9; --bar: #d6d2c8;
+    --code-bg: #0d1117; --code: #e6edf3;
+    --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, "Helvetica Neue", "PingFang SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #1b1b1b; overflow: hidden; }
+
+  /* ---------- canvas ---------- */
+  .slide {
+    position: absolute; top: 50%; left: 50%;
+    width: 1920px; height: 1080px;
+    transform: translate(-50%, -50%) scale(var(--scale, 1));
+    background: var(--bg); color: var(--text); font-family: var(--sans);
+    padding: 100px 140px 90px;
+    display: none; flex-direction: column; justify-content: space-between;
+  }
+  .slide.active { display: flex; }
+  .page {
+    position: absolute; right: 140px; bottom: 44px;
+    font-family: var(--mono); font-size: 20px; color: var(--muted);
+  }
+
+  /* ---------- type ---------- */
+  .kicker { font-family: var(--mono); font-size: 26px; letter-spacing: .1em; color: var(--accent); margin-bottom: 18px; }
+  h1 { font-size: 84px; font-weight: 700; letter-spacing: -.015em; line-height: 1.1; }
+  h1 .accent { color: var(--accent); }
+  h1 .pipe { font-family: var(--mono); color: var(--accent); }
+  .label { font-family: var(--mono); font-size: 28px; color: var(--muted); margin-bottom: 20px; }
+
+  /* ---------- code blocks ---------- */
+  .compare { display: grid; grid-template-columns: auto 1fr; gap: 0 48px; }
+  .compare.even { grid-template-columns: 1fr 1fr; }
+  .code {
+    background: var(--code-bg); color: var(--code);
+    font-family: var(--mono); font-size: 40px; line-height: 1.8;
+    padding: 36px 44px; white-space: pre;
+  }
+  .code.sm { font-size: 34px; line-height: 1.7; }
+  .op { color: #ff7b72; font-weight: 700; }
+  .f { color: #d2a8ff; }
+  .s { color: #a5d6ff; }
+  .c { color: #8b949e; }
+  .h { color: #ffa657; font-weight: 700; }
+  .step { display: inline-block; width: 100%; border-bottom: 1px dashed #30363d; padding-bottom: 12px; margin-bottom: 12px; }
+
+  /* ---------- bottom takeaway ---------- */
+  .take { font-size: 34px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 36px; }
+  .take b { color: var(--text); }
+  .take div + div { margin-top: 10px; }
+  .take .good { color: var(--accent); font-weight: 700; }
+  .take .src { font-family: var(--mono); font-size: 22px; }
+
+  /* ---------- 1: cover ---------- */
+  .cover { justify-content: center; }
+  .cover h1 { font-size: 150px; }
+  .cover .sub { font-size: 44px; color: var(--muted); margin-top: 36px; }
+  .cover .sub b { color: var(--text); }
+
+  /* ---------- 2: people ---------- */
+  .people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+  .person { border-top: 6px solid var(--text); padding-top: 32px; }
+  .person.me { border-top-color: var(--accent); }
+  .avatar {
+    width: 120px; height: 120px; border-radius: 50%;
+    background: var(--text); color: var(--bg);
+    font-family: var(--mono); font-size: 44px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 28px;
+  }
+  .person.me .avatar { background: var(--accent); }
+  .person .name { font-size: 48px; font-weight: 700; }
+  .person .known { font-family: var(--mono); font-size: 28px; color: var(--muted); margin-top: 10px; }
+  .person .role { font-size: 34px; margin-top: 24px; }
+  .person .role b { color: var(--accent); }
+
+  /* ---------- bar charts ---------- */
+  .hbars { display: flex; flex-direction: column; gap: 26px; }
+  .hbar { display: grid; grid-template-columns: 560px 1fr; align-items: center; gap: 32px; }
+  .hbar .who { font-size: 34px; text-align: right; }
+  .hbar .who small { display: block; font-family: var(--mono); font-size: 22px; color: var(--muted); margin-top: 4px; }
+  .hbar .track { display: flex; align-items: center; gap: 20px; }
+  .hbar .fill { height: 64px; background: var(--bar); width: calc(var(--v) * 1%); }
+  .hbar .num { font-family: var(--mono); font-size: 36px; font-weight: 700; white-space: nowrap; }
+  .hbar.hl .who { font-weight: 700; }
+  .hbar.hl .fill { background: var(--accent); }
+  .hbar.hl .num { color: var(--accent); }
+
+  .vchart { position: relative; height: 560px; display: flex; align-items: flex-end; gap: 18px; border-bottom: 2px solid var(--text); }
+  .vcol { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+  .vcol .fill { width: 100%; background: var(--bar); height: calc(var(--v) * 1%); min-height: 3px; }
+  .vcol .val { font-family: var(--mono); font-size: 22px; color: var(--muted); margin-bottom: 8px; }
+  .vcol .mon { position: absolute; bottom: -44px; font-family: var(--mono); font-size: 22px; color: var(--muted); }
+  .vcol.ev .fill { background: var(--accent); }
+  .vcol.ev .val { color: var(--accent); font-weight: 700; }
+  .vcol .line {
+    position: absolute; left: 50%; width: 0; border-left: 2px dashed var(--accent);
+    top: calc(var(--row) * 84px + 70px); bottom: calc(var(--v) * 1% + 44px);
+  }
+  .vcol .event {
+    position: absolute; top: calc(var(--row) * 84px); left: 50%; transform: translateX(-50%);
+    font-size: 26px; font-weight: 700; white-space: nowrap; text-align: center; line-height: 1.25;
+  }
+  .vcol .event small { display: block; font-family: var(--mono); font-size: 20px; font-weight: 400; color: var(--muted); }
+
+  /* ---------- 5: big number ---------- */
+  .big { display: flex; flex-direction: column; justify-content: center; }
+  .big .n { font-size: 220px; font-weight: 800; color: var(--accent); line-height: 1; letter-spacing: -.03em; }
+  .big .u { font-size: 40px; color: var(--muted); margin-top: 24px; }
+
+  /* ---------- 9: say no ---------- */
+  .nos { display: grid; grid-template-columns: auto auto 1fr; gap: 26px 40px; align-items: baseline; font-size: 44px; }
+  .nos .no { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
+  .nos .arrow { color: var(--muted); }
+  .nos .yes { font-family: var(--mono); font-weight: 700; }
+
+  /* ---------- 11: flow ---------- */
+  .flow { display: flex; align-items: stretch; gap: 0; }
+  .flow .box {
+    flex: 1; border: 3px solid var(--text); background: #fff; padding: 30px 30px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .flow .box.hl { border-color: var(--accent); background: #fff7ed; }
+  .flow .box .t { font-family: var(--mono); font-size: 36px; font-weight: 700; }
+  .flow .box.hl .t { color: var(--accent); }
+  .flow .box .d { font-size: 28px; color: var(--muted); margin-top: 12px; line-height: 1.4; }
+  .flow .arr { width: 70px; display: flex; align-items: center; justify-content: center; font-size: 48px; color: var(--muted); }
+
+  /* ---------- 12: make it your own ---------- */
+  .tags { display: flex; flex-wrap: wrap; gap: 18px; }
+  .tag { font-family: var(--mono); font-size: 32px; padding: 12px 24px; border: 2px solid var(--text); background: #fff; }
+  .tag.hl { border-color: var(--accent); color: var(--accent); background: #fff7ed; font-weight: 700; }
+
+  /* ---------- end ---------- */
+  .end h1 { font-size: 120px; }
+  .refs { font-family: var(--mono); font-size: 22px; color: var(--muted); line-height: 1.7; }
+
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    html, body { background: none; overflow: visible; height: auto; }
+    .slide { display: flex !important; position: relative; top: 0; left: 0; transform: none; page-break-after: always; break-after: page; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 ─────────────── cover -->
+<section class="slide cover">
+  <div class="kicker">PI.DEV</div>
+  <h1>Pi: <span class="accent">Minimal</span><br>&amp; Extensible</h1>
+  <p class="sub">“A minimal, extensible agent harness <b>that you can make your own.</b>”</p>
+</section>
+
+<!-- 2 ─────────────── who -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHAT</div>
+    <h1>Three Austrians</h1>
+  </div>
+  <div class="people">
+    <div class="person me">
+      <div class="avatar">MZ</div>
+      <div class="name">Mario Zechner</div>
+      <div class="known">libGDX</div>
+      <div class="role">builds <b>Pi</b></div>
+    </div>
+    <div class="person">
+      <div class="avatar">PS</div>
+      <div class="name">Peter Steinberger</div>
+      <div class="known">PSPDFKit</div>
+      <div class="role">builds <b>OpenClaw</b> on Pi</div>
+    </div>
+    <div class="person">
+      <div class="avatar">AR</div>
+      <div class="name">Armin Ronacher</div>
+      <div class="known">Flask · Sentry</div>
+      <div class="role">founds <b>Earendil</b>, Pi’s home</div>
+    </div>
+  </div>
+  <div class="take">
+    <div>2025: Peter gets them hooked on agents → <b>Mario builds his own</b></div>
+  </div>
+</section>
+
+<!-- 3 ─────────────── timeline -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHAT</div>
+    <h1>From Side Project to <span class="accent">20M+</span> / Month</h1>
+  </div>
+  <div class="vchart" id="growth"></div>
+  <div class="take">
+    <div class="src">npm downloads / month, pi-coding-agent (@mariozechner + @earendil-works) · 121k ★ on GitHub</div>
+  </div>
+</section>
+
+<!-- 4 ─────────────── benchmark -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY MINIMAL</div>
+    <h1>Minimal ≠ Weak</h1>
+  </div>
+  <div class="hbars">
+    <div class="hbar" style="--v:75.5"><div class="who">Codex CLI<small>GPT-5.1-Codex-Max · #1</small></div><div class="track"><div class="fill"></div><span class="num">60.4%</span></div></div>
+    <div class="hbar" style="--v:67.8"><div class="who">Terminus 2<small>Gemini 3 Pro · #5</small></div><div class="track"><div class="fill"></div><span class="num">54.2%</span></div></div>
+    <div class="hbar hl" style="--v:62.3"><div class="who">pi<small>Claude Opus 4.5 · #7</small></div><div class="track"><div class="fill"></div><span class="num">49.8%</span></div></div>
+    <div class="hbar" style="--v:50.1"><div class="who">Claude Code<small>Claude Sonnet 4.5 · #18</small></div><div class="track"><div class="fill"></div><span class="num">40.1%</span></div></div>
+  </div>
+  <div class="take">
+    <div>Terminus 2: <b>just a tmux session</b>, no fancy tools</div>
+    <div class="src">Terminal-Bench 2.0 leaderboard, Dec 2, 2025</div>
+  </div>
+</section>
+
+<!-- 5 ─────────────── prompt + tools -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY MINIMAL</div>
+    <h1>System Prompt + Tools</h1>
+  </div>
+  <div class="compare">
+    <div>
+      <div class="label">tools</div>
+<div class="code">read
+write
+edit
+bash</div>
+    </div>
+    <div class="big">
+      <div class="n">&lt; 1,000</div>
+      <div class="u">tokens for system prompt + all tool definitions</div>
+    </div>
+  </div>
+  <div class="take">
+    <div>Frontier models are <b>already RL-trained to be coding agents</b></div>
+    <div>No need to re-teach them, <span class="good">just get out of the way</span></div>
+  </div>
+</section>
+
+<!-- 6 ─────────────── mcp problem -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY MINIMAL</div>
+    <h1>The Problem with MCP</h1>
+  </div>
+  <div class="hbars">
+    <div class="hbar" style="--v:90"><div class="who">Chrome DevTools MCP<small>26 tools</small></div><div class="track"><div class="fill"></div><span class="num">18.0k</span></div></div>
+    <div class="hbar" style="--v:68.5"><div class="who">Playwright MCP<small>21 tools</small></div><div class="track"><div class="fill"></div><span class="num">13.7k</span></div></div>
+    <div class="hbar hl" style="--v:1.2"><div class="who">README + scripts<small>4 CLI tools</small></div><div class="track"><div class="fill"></div><span class="num">225</span></div></div>
+  </div>
+  <div class="take">
+    <div>Tokens in context <b>every session, used or not</b></div>
+    <div>And every tool output <b>has to pass through the context</b></div>
+  </div>
+</section>
+
+<!-- 7 ─────────────── code is all you need -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY MINIMAL</div>
+    <h1>Code Is All You Need</h1>
+  </div>
+  <div class="compare even">
+    <div>
+      <div class="label">README.md · 225 tokens</div>
+<div class="code sm">./start.js
+./nav.js <span class="s">https://example.com</span>
+./eval.js <span class="s">'document.title'</span>
+./screenshot.js</div>
+    </div>
+    <div>
+      <div class="label">what the agent writes</div>
+<div class="code sm"><span class="op">for</span> u <span class="op">in</span> $(cat urls.txt); <span class="op">do</span>
+  ./nav.js <span class="s">$u</span> <span class="op">&amp;&amp;</span> ./screenshot.js
+<span class="op">done</span> <span class="op">&gt;</span> shots.txt
+<span class="c"># 0 tokens until you read it</span></div>
+    </div>
+  </div>
+  <div class="take">
+    <div>Read the README <b>only when needed</b></div>
+    <div>Outputs go to <span class="good">files and pipes, not the context</span></div>
+  </div>
+</section>
+
+<!-- 8 ─────────────── codemode -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY MINIMAL</div>
+    <h1>Codemode: Pipes for MCP <span class="pipe">|</span></h1>
+  </div>
+  <div class="compare">
+    <div>
+      <div class="label">CLI</div>
+<div class="code"><span class="step">slack --help</span>
+slack history dev
+<span class="op">|</span> grep bug
+<span class="op">|</span> head -5</div>
+    </div>
+    <div>
+      <div class="label">Codemode · Pi 1.0</div>
+<div class="code"><span class="step"><span class="op">await</span> <span class="h">searchTools</span>(<span class="s">"slack"</span>)</span>
+(<span class="op">await</span> tools.<span class="f">mcp__slack__history</span>(<span class="s">"dev"</span>))
+  <span class="op">.</span><span class="f">filter</span>(m =&gt; m.text.<span class="f">includes</span>(<span class="s">"bug"</span>))
+  <span class="op">.</span><span class="f">slice</span>(0, 5)</div>
+    </div>
+  </div>
+  <div class="take">
+    <div>Plain MCP: <b>every Slack tool definition + 100 messages in context</b></div>
+    <div>Codemode: <span class="good">1 tool found on demand, LLM sees only 5 messages</span></div>
+  </div>
+</section>
+
+<!-- 9 ─────────────── say no -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY MINIMAL</div>
+    <h1>Other Tricks: <span class="accent">Say No</span></h1>
+  </div>
+  <div class="nos">
+    <span class="no">built-in to-dos</span><span class="arrow">→</span><span class="yes">TODO.md</span>
+    <span class="no">plan mode</span><span class="arrow">→</span><span class="yes">PLAN.md</span>
+    <span class="no">background bash</span><span class="arrow">→</span><span class="yes">tmux</span>
+    <span class="no">sub-agents</span><span class="arrow">→</span><span class="yes">bash: pi --print</span>
+    <span class="no">permission prompts</span><span class="arrow">→</span><span class="yes">YOLO, sandbox it</span>
+  </div>
+  <div class="take">
+    <div>Fewer features, <span class="good">more files you can see</span></div>
+  </div>
+</section>
+
+<!-- 10 ─────────────── extensible -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY EXTENSIBLE</div>
+    <h1>Not in Core? <span class="accent">Build It</span></h1>
+  </div>
+  <div class="compare">
+    <div>
+      <div class="label">Pi core</div>
+<div class="code sm">read
+write
+edit
+bash</div>
+    </div>
+    <div>
+      <div class="label">my plan-mode extension</div>
+<div class="code sm"><span class="op">export default</span> (pi) =&gt; {
+  pi.<span class="f">registerCommand</span>(<span class="s">"plan"</span>, { handler: toggle })
+  pi.<span class="f">on</span>(<span class="s">"tool_call"</span>, e =&gt;
+    enabled &amp;&amp; e.toolName === <span class="s">"edit"</span>
+      &amp;&amp; { <span class="h">block</span>: <span class="op">true</span> })
+}</div>
+    </div>
+  </div>
+  <div class="take">
+    <div>Not in core: <b>sub-agents, plan mode</b></div>
+    <div>Extension: <span class="good">/plan in ~100 lines</span></div>
+  </div>
+</section>
+
+<!-- 11 ─────────────── self-modifying -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY EXTENSIBLE</div>
+    <h1>Ask Pi to Extend Pi</h1>
+  </div>
+  <div class="flow">
+    <div class="box"><div class="t">“add /hello”</div><div class="d">one sentence<br>to the agent</div></div>
+    <div class="arr">→</div>
+    <div class="box"><div class="t">hello.ts</div><div class="d">Pi reads its own docs,<br>writes the extension</div></div>
+    <div class="arr">→</div>
+    <div class="box"><div class="t">/reload</div><div class="d">hot reload,<br>same session</div></div>
+    <div class="arr">→</div>
+    <div class="box hl"><div class="t">/hello ✓</div><div class="d">state persisted<br>in the session</div></div>
+  </div>
+  <div class="take">
+    <div>Software that <span class="good">builds itself</span></div>
+  </div>
+</section>
+
+<!-- 12 ─────────────── make it your own -->
+<section class="slide">
+  <div>
+    <div class="kicker">WHY EXTENSIBLE</div>
+    <h1>Make It Your Own</h1>
+  </div>
+  <div>
+    <div class="label">my ~/.pi/agent/extensions</div>
+    <div class="tags">
+      <span class="tag">plan-mode</span><span class="tag">scheduler</span><span class="tag">mermaid-columns</span>
+      <span class="tag">mac-notify</span><span class="tag">claw-remote</span><span class="tag">model-auto-upgrade</span>
+      <span class="tag">browser-actions</span><span class="tag">tmux-cursor</span>
+    </div>
+    <div class="label" style="margin-top:56px">built on Pi</div>
+    <div class="tags">
+      <span class="tag hl">OpenClaw</span><span class="tag hl">pi-imessage</span>
+    </div>
+  </div>
+  <div class="take">
+    <div>Share it: <b>pi install npm:@you/pi-tools</b></div>
+  </div>
+</section>
+
+<!-- 13 ─────────────── end -->
+<section class="slide end">
+  <div>
+    <div class="kicker">TL;DR</div>
+    <h1>Minimal core.<br><span class="accent">Extensible everything.</span></h1>
+  </div>
+  <div class="refs">
+    mariozechner.at/posts/2025-11-30-pi-coding-agent<br>
+    mariozechner.at/posts/2025-11-02-what-if-you-dont-need-mcp<br>
+    lucumr.pocoo.org/2026/1/31/pi · lucumr.pocoo.org/2026/10/6/codemode<br>
+    earendil.com/posts/you-said-no-mcp · changchen.me
+  </div>
+</section>
+
+<script>
+  // ---- growth chart: npm downloads/month (millions), both package names ----
+  const growth = [
+    ["Aug", 0], ["Sep", 0], ["Oct", 0], ["Nov", 0.006], ["Dec", 0.017],
+    ["Jan", 1.13], ["Feb", 5.34], ["Mar", 9.63], ["Apr", 8.33], ["May", 9.54],
+    ["Jun", 14.22], ["Jul", 9.85], ["Aug", 12.13], ["Sep", 16.18], ["Oct", 21.78],
+  ];
+  const events = {
+    0:  ["repo created", "2025-08", 2],
+    3:  ["pi blog post", "2025-11-30", 0],
+    5:  ["OpenClaw", "2026-01-30", 2],
+    8:  ["joins Earendil", "2026-04-08", 0],
+    14: ["Pi 1.0 · MCP", "2026-10-01", 0],
+  };
+  const max = 24;
+  document.getElementById("growth").innerHTML = growth.map(([m, v], i) => {
+    const ev = events[i];
+    const val = v >= 1 ? v.toFixed(1) + "M" : (v > 0 ? Math.round(v * 1000) + "k" : "");
+    const h = (v / max) * 72;
+    return `<div class="vcol${ev ? " ev" : ""}" style="--v:${h};--row:${ev ? ev[2] : 0}">
+      ${ev ? `<div class="event">${ev[0]}<small>${ev[1]}</small></div><div class="line"></div>` : ""}
+      <div class="val">${val}</div>
+      <div class="fill"></div>
+      <div class="mon">${m}</div>
+    </div>`;
+  }).join("");
+
+  // ---- navigation: ←/→, space, #n in URL; F = fullscreen ----
+  const slides = [...document.querySelectorAll(".slide")];
+  slides.forEach((s, i) => s.insertAdjacentHTML("beforeend", `<div class="page">${i + 1} / ${slides.length}</div>`));
+  let cur = Math.min(Math.max(parseInt(location.hash.slice(1)) || 1, 1), slides.length) - 1;
+  const show = (i) => {
+    cur = Math.min(Math.max(i, 0), slides.length - 1);
+    slides.forEach((s, j) => s.classList.toggle("active", j === cur));
+    history.replaceState(null, "", "#" + (cur + 1));
+  };
+  const fit = () => document.documentElement.style.setProperty("--scale", Math.min(innerWidth / 1920, innerHeight / 1080));
+  addEventListener("resize", fit); fit(); show(cur);
+  addEventListener("hashchange", () => show((parseInt(location.hash.slice(1)) || 1) - 1));
+  addEventListener("keydown", (e) => {
+    if (["ArrowRight", "PageDown", " "].includes(e.key)) show(cur + 1);
+    if (["ArrowLeft", "PageUp"].includes(e.key)) show(cur - 1);
+    if (e.key === "f") document.documentElement.requestFullscreen?.();
+  });
+</script>
+</body>
+</html>

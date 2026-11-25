@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extensible: Not in Core? Build It</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --text: #24292f; --muted: #8a8f98; --border: #e2ded5;
+    --accent: #c2410c; --code-bg: #0d1117; --code: #e6edf3;
+    --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #1b1b1b; overflow: hidden; }
+  .stage {
+    position: absolute; top: 50%; left: 50%;
+    width: 1920px; height: 1080px;
+    transform: translate(-50%, -50%) scale(var(--scale, 1));
+    background: var(--bg); color: var(--text); font-family: var(--sans);
+    padding: 110px 140px 90px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  h1 { font-size: 84px; font-weight: 700; letter-spacing: -.01em; }
+  h1 .accent { color: var(--accent); }
+  h1 .pipe { font-family: var(--mono); color: var(--accent); }
+
+  .compare { display: grid; grid-template-columns: auto 1fr; gap: 0 48px; }
+  .head { font-family: var(--mono); font-size: 28px; color: var(--muted); margin-bottom: 20px; }
+  .col {
+    background: var(--code-bg); color: var(--code);
+    font-family: var(--mono); font-size: 36px; line-height: 1.7;
+    padding: 36px 44px; white-space: pre;
+  }
+  .op { color: #ff7b72; font-weight: 700; }
+  .f { color: #d2a8ff; }
+  .s { color: #a5d6ff; }
+  .c { color: #8b949e; }
+  .h { color: #ffa657; font-weight: 700; }
+  .step {
+    display: inline-block; width: 100%;
+    border-bottom: 1px dashed #30363d; padding-bottom: 12px; margin-bottom: 12px;
+  }
+
+  .without {
+    font-size: 34px; color: var(--muted);
+    border-top: 1px solid var(--border); padding-top: 36px;
+  }
+  .without b { color: var(--text); }
+  .without div + div { margin-top: 10px; }
+  .without .good { color: var(--accent); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <h1>Extensible: Not in Core? <span class="accent">Build It</span></h1>
+
+  <div class="compare">
+    <div>
+      <div class="head">Pi core</div>
+<div class="col">read
+write
+edit
+bash</div>
+    </div>
+    <div>
+      <div class="head">my plan-mode extension</div>
+<div class="col"><span class="op">export default</span> (pi) =&gt; {
+  pi.<span class="f">registerCommand</span>(<span class="s">"plan"</span>, { handler: toggle })
+  pi.<span class="f">on</span>(<span class="s">"tool_call"</span>, e =&gt;
+    enabled &amp;&amp; e.toolName === <span class="s">"edit"</span>
+      &amp;&amp; { <span class="h">block</span>: <span class="op">true</span> })
+}</div>
+    </div>
+  </div>
+
+  <div class="without">
+    <div>Not in core: <b>sub-agents, plan mode</b></div>
+    <div>Extension: <span class="good">/plan in ~100 lines, or just ask Pi to write it</span></div>
+  </div>
+
+</div>
+<script>
+  const fit = () => document.getElementById('stage').style.setProperty(
+    '--scale', Math.min(innerWidth / 1920, innerHeight / 1080));
+  addEventListener('resize', fit); fit();
+  addEventListener('keydown', e => { if (e.key === 'f') document.documentElement.requestFullscreen?.(); });
+</script>
+</body>
+</html>
