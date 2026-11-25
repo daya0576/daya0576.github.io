@@ -36,6 +36,23 @@
 
   {{- /* RSS/Atom Feed */ -}}
   <link rel="alternate" type="application/atom+xml" title="{{ $.Site.Title }}" href="{{ "atom.xml" | absURL }}" />
+
+  {{- /* Identity Verification Links */ -}}
+  {{- with $.Site.Params.social.github }}
+  <link rel="me" href="https://github.com/{{ . }}" />
+  {{- end }}
+  {{- with $.Site.Params.social.linkedin }}
+  <link rel="me" href="https://www.linkedin.com/in/{{ . }}/" />
+  {{- end }}
+  {{- with $.Site.Params.social.twitter }}
+  <link rel="me" href="https://x.com/{{ . }}" />
+  {{- end }}
+  {{- with $.Site.Params.social.youtube }}
+  <link rel="me" href="https://youtube.com/{{ . }}" />
+  {{- end }}
+  {{- with $.Site.Params.social.instagram }}
+  <link rel="me" href="https://instagram.com/{{ . }}" />
+  {{- end }}
   
   {{- /* Language */ -}}
   <meta property="og:locale" content="{{ $.Site.Language.Locale }}" />
