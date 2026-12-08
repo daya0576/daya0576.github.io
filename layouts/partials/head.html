@@ -16,7 +16,7 @@
   {{- if .Description -}}
     <meta name="description" content="{{ .Description }}" />
   {{- else if .IsPage -}}
-    <meta name="description" content="{{ .Summary | truncate 160 }}" />
+    <meta name="description" content="{{ .Summary | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 160 }}" />
   {{- else -}}
     <meta name="description" content="{{ $.Site.Params.description }}" />
   {{- end -}}
@@ -32,7 +32,9 @@
   <meta name="author" content="{{ $.Site.Params.author.name }}" />
 
   {{- /* Canonical URL */ -}}
+  {{- if ne .Kind "404" }}
   <link rel="canonical" href="{{ .Permalink }}" />
+  {{- end }}
 
   {{- /* RSS/Atom Feed */ -}}
   <link rel="alternate" type="application/atom+xml" title="{{ $.Site.Title }}" href="{{ "atom.xml" | absURL }}" />
@@ -55,7 +57,7 @@
   {{- end }}
   
   {{- /* Language */ -}}
-  <meta property="og:locale" content="{{ $.Site.Language.Locale }}" />
+  {{- $ogLocale := cond (eq $.Site.Language.Locale "zh-hans") "zh_CN" $.Site.Language.Locale -}}
   <meta http-equiv="content-language" content="{{ $.Site.Language.Locale }}" />
 
   {{- /* Open Graph Tags */ -}}
@@ -65,12 +67,12 @@
   {{- if .Description -}}
     <meta property="og:description" content="{{ .Description }}" />
   {{- else if .IsPage -}}
-    <meta property="og:description" content="{{ .Summary | truncate 160 }}" />
+    <meta property="og:description" content="{{ .Summary | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 160 }}" />
   {{- else -}}
     <meta property="og:description" content="{{ $.Site.Params.description }}" />
   {{- end -}}
   <meta property="og:site_name" content="{{ $.Site.Title }}" />
-  <meta property="og:locale" content="{{ $.Site.Language.Locale }}" />
+  <meta property="og:locale" content="{{ $ogLocale }}" />
   
   {{- /* Open Graph Images */ -}}
   {{- with .Params.images -}}
@@ -119,8 +121,12 @@
   {{- end -}}
 
   {{- /* Additional SEO meta tags */ -}}
+  {{- if eq .Kind "404" }}
+  <meta name="robots" content="noindex, nofollow" />
+  {{- else }}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow" />
+  {{- end }}
 
   {{- /* Mobile Web App Capable */ -}}
   <meta name="mobile-web-app-capable" content="yes" />
@@ -128,7 +134,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 
   {{- /* Favicon */ -}}
-  <link rel="shortcut icon" type="image/x-icon" href="{{ $.Site.Params.favicon | relURL }}" />
+  <link rel="shortcut icon" type="image/x-icon" href="{{ (or $.Site.Params.favicon $.Site.Params.logo "favicon.ico") | relURL }}" />
   
   {{- /* Styles */ -}}
   {{ $options := (dict "outputStyle" "compressed" "enableSourceMap" (not hugo.IsProduction)) }}

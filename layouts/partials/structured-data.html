@@ -25,14 +25,6 @@
         "https://youtube.com/{{ $.Site.Params.social.youtube }}",
         "https://instagram.com/{{ $.Site.Params.social.instagram }}"
       ]
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "{{ .Permalink }}search?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
     }
   }
   </script>
@@ -106,7 +98,7 @@
     "@type": "BlogPosting",
     "headline": "{{ .Title }}",
     "name": "{{ .Title }}",
-    "description": "{{ if .Description }}{{ .Description }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}",
+    "description": "{{ if .Description }}{{ .Description }}{{ else }}{{ .Summary | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 160 }}{{ end }}",
     "url": "{{ .Permalink }}",
     "mainEntityOfPage": {
       "@type": "WebPage",
@@ -126,7 +118,7 @@
       "url": "{{ $.Site.BaseURL }}",
       "logo": {
         "@type": "ImageObject",
-        "url": "{{ $.Site.BaseURL }}{{ $.Site.Params.logo | default "images/logo.png" }}",
+        "url": "{{ ($.Site.Params.logo | default "images/logo.png") | absURL }}",
         "width": 600,
         "height": 60
       }
@@ -253,7 +245,7 @@
     "@type": "CollectionPage",
     "name": "{{ .Title }}",
     "url": "{{ .Permalink }}",
-    "description": "{{ if .Description }}{{ .Description }}{{ else }}{{ .Summary | plainify }}{{ end }}",
+    "description": "{{ $d := or .Description (.Summary | plainify | htmlUnescape | replaceRE `\\s+` ` ` | strings.TrimSpace) }}{{ $d | default $.Site.Params.description }}",
     "inLanguage": "{{ $.Site.Language.Locale }}",
     "isPartOf": {
       "@type": "WebSite",
