@@ -245,7 +245,7 @@
     "@type": "CollectionPage",
     "name": "{{ .Title }}",
     "url": "{{ .Permalink }}",
-    "description": "{{ if .Description }}{{ .Description }}{{ else }}{{ .Summary | plainify }}{{ end }}",
+    "description": "{{ $d := or .Description (.Summary | plainify | htmlUnescape | replaceRE `\\s+` ` ` | strings.TrimSpace) }}{{ $d | default $.Site.Params.description }}",
     "inLanguage": "{{ $.Site.Language.Locale }}",
     "isPartOf": {
       "@type": "WebSite",
