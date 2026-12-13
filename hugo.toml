@@ -60,7 +60,7 @@ enableRobotsTXT = true
   # SEO settings
   [params.seo]
     type = "Person"
-    name = "Henry Z"
+    name = "Henry Zhu"
     jobTitle = "Site Reliability Engineer"
     location = "Shanghai, China"
 
@@ -71,8 +71,15 @@ enableRobotsTXT = true
     isPlainText = true
     isHTML = false
     notAlternative = true
+  [outputFormats.LLMs]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    isHTML = false
+    notAlternative = true
 
 [outputs]
+  home = ["HTML", "RSS", "LLMs"]
   page = ["HTML", "Markdown"]
 
 [taxonomies]
