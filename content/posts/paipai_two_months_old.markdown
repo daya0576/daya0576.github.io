@@ -6,6 +6,9 @@ categories:
 - 育儿
 series: 
 - paipai
+noindex: true
+sitemap:
+  disable: true
 ---
 
 > 其实小孩子真的没想象中的那么难带，多点耐心和细心就行了，到最后你会发现，带着带着就崩溃了[泣不成声]

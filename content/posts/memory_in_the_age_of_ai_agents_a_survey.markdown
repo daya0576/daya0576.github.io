@@ -3,6 +3,7 @@ title: "读 Memory in the Age of AI Agents: A Survey"
 date: 2026-03-16T15:00:51+08:00
 draft: true
 toc: true
+description: "自从将基于 pi 构建的 iMessage 机器人加入家庭群聊后，最近每天晚上都会一起闲聊数小时。 由于记忆系统设计较为简单，逐渐遇到一些新的问题：例如 1）开启新 session 后，历史聊天记录虽然持久化保存。"
 ---
 
 > https://arxiv.org/abs/2512.13564   

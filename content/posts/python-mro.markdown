@@ -4,6 +4,7 @@ title: "Python MRO(Method Resolution Order)笔记 "
 date: 2017-03-21 2:16:15
 comments: true
 tags: [python]
+description: "来Hypers上班的第一周, 俊哥提到Python的继承很灵活, 调用class内的方法的话, 有自己的一套MRO(Method Resolution Order). 我找了资料仔细阅读了一下, 这篇日志是我做的笔记. Method Resolution Order 1."
 ---
 
 来Hypers上班的第一周, 俊哥提到Python的继承很灵活, 调用class内的方法的话, 有自己的一套MRO(Method Resolution Order).    

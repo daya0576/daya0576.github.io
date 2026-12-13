@@ -7,6 +7,7 @@ categories:
 - Python
 series:
 - CPython
+description: "上一章中，我们讨论了 Python 代码运行的三部曲。这一章我们将进一步深入理解 python 编译器是如何生产出最终执行所需的 code object（bytecode）。 什么是 CPython compiler？ 传统编译器（例如 LLVM），目标是同时支持多种源代码。"
 ---
 
 [上一章](/blog/20260530/read-python-behind-the-scenes-1-cpython-vm/)中，我们讨论了 Python 代码运行的三部曲。这一章我们将进一步深入理解 python 编译器是如何生产出最终执行所需的 code object（bytecode）。

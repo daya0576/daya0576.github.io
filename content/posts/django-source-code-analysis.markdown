@@ -4,6 +4,7 @@ title: "Django 阅读源码笔记 - Hypers第一周"
 date: 2017-03-19 1:17:07
 comments: true
 tags: [hypers, django]
+description: "来Hypers上班的第一周, 在看Django的middleware的时候, 对process request, view, template和response的四个过程有些疑惑, 俊哥建议我读一下django的源码. 在这篇日志中。"
 ---
 
 来Hypers上班的第一周, 在看Django的middleware的时候, 对process `request, view, template和response`的四个过程有些疑惑, 俊哥建议我读一下django的源码.     

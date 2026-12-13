@@ -2,6 +2,7 @@
 title: "《Eating well: the first year》"
 date: 2026-02-05T12:55:15+08:00
 draft: true
+description: "Eating well: the first year - A guide to introducing solids and eating well up to baby’s first birthday. 派派从八月龄开始变得“叛逆”，从张嘴接受喂食的乖乖小鸟，变成抢勺子争夺主动权的小大人。"
 ---
 
 > Eating well: the first year - A guide to introducing solids and eating well up to baby’s first birthday.

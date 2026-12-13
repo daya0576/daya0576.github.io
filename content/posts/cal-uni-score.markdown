@@ -4,6 +4,7 @@ title: "爬教务处成绩代码log"
 date: 2014-08-01 00:05:13
 comments: true
 tags: [study, python]
+description: "打包好的exe： 源代码在github上:python代码 代码有由3部分组成 1. 用urllib登陆教务处，返回html 2. 用beautifulsoup对html的parse 3. 最后用p2exe打包为可执行文件 以前写过一个登陆教务处网站的小程序。"
 ---
 
 打包好的exe：[http://pan.baidu.com/s/1nt9eTYh](http://pan.baidu.com/s/1nt9eTYh)   

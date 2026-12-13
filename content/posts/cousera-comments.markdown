@@ -4,6 +4,7 @@ title: "Coursera 作业互评"
 date: 2014-04-29 17:29:28
 comments: true
 tags: [study, python, cousera]
+description: "《An Introduction to Interactive Programming in Python》 这门课程的大作业是随机五个人互评。 突然想去看看之前mini_project别人给我的评价 不看不知道 一看吓一跳 感动的都要哭了 T ^ T 敢不敢再负责一点"
 ---
 
 >《An Introduction to Interactive Programming in Python》

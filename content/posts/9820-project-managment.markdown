@@ -4,6 +4,7 @@ title: "GSOE9820 Project Management 16s2"
 date: 2016-08-11 11:30:39
 comments: true
 tags: [unsw]
+description: "The second term of my master degree in UNSW This blog is sharing my experience of GSOE9820 Project Management in 16s2 Share your experience about"
 ---
 
 The second term of my master degree in UNSW         

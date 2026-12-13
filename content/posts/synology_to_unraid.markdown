@@ -3,6 +3,7 @@ title: "万兆 nas diy 搭建小记（Synology -> Unraid）"
 date: 2024-12-28T06:13:48+08:00
 categories:
 - 硬件
+description: "自从购买了 Mac Mini M4 PRO, 博主便寝食难安 :( 原因竟是选配了「万兆」网口，却无奈家中预铺的网线与群晖 DS220+ 都受限千兆，白白浪费着实令人焦虑。 近日更是被群晖硬盘“炒豆子”声音困扰，于是便着手打造一台心目中理想的万兆 nas 🤩 1."
 ---
 
 自从购买了 Mac Mini M4 PRO, 博主便寝食难安 :(

@@ -6,6 +6,9 @@ series:
 categories:
 - 派派
 - 育儿
+noindex: true
+sitemap:
+  disable: true
 ---
 
 ![902B46A4-472A-4EA9-BBC2-C3616964D416_1_105_c](/images/blog/global/902B46A4-472A-4EA9-BBC2-C3616964D416_1_105_c.jpeg)

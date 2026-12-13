@@ -6,6 +6,7 @@ categories:
 - AI
 series:
 - ai_freshman
+description: "尽管本文的最佳实践都是针对 Claude Code，但触类旁通，真正学习的是与 AI 打交道的沟通技巧。 “how I use Claude Code” - @bcherny There is no one correct way to use Claude Code: we"
 ---
 
 ![](/images/blog/global/17716550765797.jpg)

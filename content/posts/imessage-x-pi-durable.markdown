@@ -8,6 +8,7 @@ categories:
 - Pi
 series:
 - Pi
+seoTitle: "iMessage x Pi Durable：构建自恢复的 macOS iMessage AI Agent"
 ---
 
 > A minimal and self-managing iMessage bot — powered by pi durable

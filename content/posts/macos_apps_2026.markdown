@@ -5,6 +5,7 @@ categories:
 - APPLE
 - 奇技淫巧
 toc: true
+description: "朋友推荐的一个视频，分享了博主在 2026 年最喜欢的 macOS APP。试用后无论是提升生产力，还是对自己创作新软件，都挺有帮助。 Cotypist – Folder Peek – DockDoor – TypeWhisper – Hyperkey – AntiNote –"
 ---
 
 <div class="video-wrapper">

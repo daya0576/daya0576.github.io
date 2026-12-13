@@ -7,6 +7,7 @@ series:
 categories:
 - 读书
 - 育儿
+description: "本文为《How to Talk So Little Kids Will Listen》第二部分的阅读笔记（8/15），包括常见的亲子冲突，以及解决的办法。 1. 好好吃饭 家中餐厅最容易变为战场，面对孩子“讨价还价” ------ 只有先吃一个冰淇淋才愿意吃蔬菜，作为父母应该怎么办呢？"
 ---
 
 本文为《How to Talk So Little Kids Will Listen》第二部分的阅读笔记（8/15），包括常见的亲子冲突，以及解决的办法。

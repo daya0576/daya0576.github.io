@@ -6,6 +6,7 @@ categories:
 - Pi
 series:
 - Pi
+description: "Mario 和 Armen 的专访，简单记录观看的几点笔记。 \"..I think like human progress comes from like building on top of each other\" \"..I really didn't care that it spits"
 ---
 
 <div class="video-wrapper">

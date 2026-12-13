@@ -5,6 +5,7 @@ tags:
 - 个人相关
 categories:
 - 个人相关
+description: "近期看了一部电影：《首尔之春》，便萌生了韩国（South Korea）旅行的念头。正好趁五一假期，完成了一场六日五晚的冒险。 从上海出发，两小时的飞行便抵达首尔仁川机场（Incheon International Airport），后三天乘坐 KTX 到达釜山（Busan）。"
 ---
 
 近期看了一部电影：[《首尔之春》](https://movie.douban.com/subject/35712804/)，便萌生了韩国（South Korea）旅行的念头。正好趁五一假期，完成了一场六日五晚的冒险。

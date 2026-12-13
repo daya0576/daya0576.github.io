@@ -4,6 +4,7 @@ title: "<算法导论(3rd)>第六章 - Heap!Heap!Heap!"
 date: 2018-02-03 20:14:24
 comments: true
 tags: [算法导论, algorithm]
+description: "第一次懵懵懂懂接触Heap是在学信息检索的时候, 讲到用min heap直接在disk上对posting lists做合并操作. 今天看了 第六章堆排序, 感触颇深, 以此博客记录一下. 6.1 堆: 概要 (二叉)堆可以看作为一个完全二叉树."
 ---
 
 第一次懵懵懂懂接触Heap是在学信息检索的时候, 讲到用min heap直接在disk上对posting lists做合并操作.   

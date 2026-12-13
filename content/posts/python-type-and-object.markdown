@@ -3,6 +3,7 @@ title: 浅谈 Python Metaclass（上）：type 与 object 原理介绍
 date: 2020-11-22 14:57:50
 categories:
 - PYTHON
+description: "我们都知道 python 中有一个特性叫做「万物皆对象」，而个人一直对其中的 type 与 object 对象一知半解。刚好周末看到一篇很不错的文章：《Python Types and Objects》。"
 ---
 
 

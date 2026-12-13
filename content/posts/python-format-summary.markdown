@@ -4,6 +4,7 @@ title: "熟悉的陌生人: Python format用法大全~"
 date: 2017-08-10 11:04:03
 comments: true
 tags: [python]
+description: "今天看到官方文档的时候, 突然发现format()这个方法这么强大, 有好多原先不知道的用法. 用这篇博客总结了一下. 语法总结(1.field_name 2. conversion 3. format_spec) 第一眼可能给有些头晕, 但每个选项都懂了之后。"
 ---
 
 今天看到[官方文档](https://docs.python.org/3/library/string.html#format-string-syntax)的时候, 突然发现format()这个方法这么强大, 有好多原先不知道的用法. 用这篇博客总结了一下.    

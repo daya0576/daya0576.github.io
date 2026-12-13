@@ -3,6 +3,7 @@ title: Python 版本管理 & 虚拟环境的那些事
 date: 2019-07-08 18:52:56
 categories:
 - PYTHON
+description: "好几个月前的一个月黑风高的深夜，和同事对 Python 的版本管理 & 虚拟环境进行了一些讨论。写一篇博客纪念一下，也算是作为个人的笔记。 如果你对 pyenv, virtualenv, virtualenv-wrapper, venv, pipenv 等一系列名词存在一些困惑。"
 ---
 
 

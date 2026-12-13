@@ -4,6 +4,7 @@ title: "Python - Note of Garbage Collection"
 date: 2017-02-14 15:30:18
 comments: true
 tags: [Python, interview]
+description: "阅读了一篇Python垃圾回收的文章, 用这篇日志记录一下. 原文地址: Introduction to Python Memory Management 不像c和c艹, Python的内存分配和释放是完全自动的. Python的两个内存管理策略: 1."
 ---
 
 阅读了一篇Python垃圾回收的文章, 用这篇日志记录一下. 原文地址: [http://www.digi.com/wiki/developer/index.php/Python_Garbage_Collection](http://www.digi.com/wiki/developer/index.php/Python_Garbage_Collection)    

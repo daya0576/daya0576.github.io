@@ -8,6 +8,7 @@ categories:
 - 开源
 series: 
 - python
+seoTitle: "Nightwatcher - Open-Source Python IP Camera & RTSP Baby Monitor Viewer"
 ---
 
 GitHub: https://github.com/daya0576/nightwatcher

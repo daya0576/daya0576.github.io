@@ -37,8 +37,8 @@ enableRobotsTXT = true
         enable = true
 
 [params]
-  description = "Henry Zhu (daya0576) · SRE 工程师的技术博客"
-  keywords = ["Henry Zhu", "daya0576", "SRE", "Python", "DevOps", "系统可靠性", "Site Reliability Engineering", "技术博客", "育儿", "乒乓球"]
+  description = "Henry Zhu (daya0576) · SRE / Python / AI Agent 技术博客"
+  keywords = ["Henry Zhu", "daya0576", "SRE", "Site Reliability Engineering", "Python", "CPython", "AI Agent", "Homelab", "Beaver Habit Tracker", "系统可靠性"]
   logo = "favicon.ico"
 
   # SEO and Social Media

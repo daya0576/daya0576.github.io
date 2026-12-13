@@ -6,6 +6,7 @@ categories:
 - Python
 series:
 - CPython
+description: "通过这一章我们将尝试理解，下面这一行简短的 python 代码背后，究竟发生了什么？ 初探字节码 首先将代码片段转化为字节码： 从之前的章节了解到，CPython VM 通过 value stack 执行计算： 1. 第一步：LOAD_NAME 获取 b 变量的值，并压入 stack 中 2."
 ---
 
 > https://tenthousandmeters.com/blog/python-behind-the-scenes-5-how-variables-are-implemented-in-cpython/

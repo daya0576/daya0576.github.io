@@ -7,6 +7,7 @@ categories:
 - Python
 series:
 - CPython
+description: "读 Python behind the scenes #7: how Python attributes work — Henry Zhu (daya0576) 技术与实践笔记。"
 ---
 
 > https://tenthousandmeters.com/blog/python-behind-the-scenes-7-how-python-attributes-work/

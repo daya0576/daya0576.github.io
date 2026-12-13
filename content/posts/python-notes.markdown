@@ -4,6 +4,7 @@ title: "Python Personal Note"
 date: 2016-12-04 13:08:59
 comments: true
 tags: [python, study]
+description: "Planning to figure out problems of Python that confused me for a long phase. The blog trace the steps of my study."
 ---
 
 Planning to figure out problems of Python that confused me for a long phase.      

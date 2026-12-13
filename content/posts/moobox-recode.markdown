@@ -6,6 +6,7 @@ comments: true
 tags: [moobox, work]
 categories:
 - CAREER
+description: "在moobox工作了两个月，用这篇日志记录这段日子的点点滴滴。 moobox经历~ 转眼大学就毕业了，什么也没学会，就会点python。 带着瘦弱的身体在上海这个充满梦想的城市横冲乱撞。 面试 故事还是从面试开始说起吧。 七月份来上海找工作，主要面试前端和python后台的职位。"
 ---
 
 

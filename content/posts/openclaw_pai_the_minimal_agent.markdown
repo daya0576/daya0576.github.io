@@ -7,6 +7,7 @@ categories:
 - Pi
 series:
 - Pi
+description: "OpenClaw runs a single embedded agent runtime derived from pi-mono. 在翻阅 OpenClaw 文档时，无意发现其 Agent Runtime 是基于 pi-mono 构建。"
 ---
 
 > OpenClaw runs a single embedded agent runtime derived from pi-mono.

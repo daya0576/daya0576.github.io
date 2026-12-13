@@ -4,6 +4,7 @@ title: "Django 子查询(Subquery)"
 date: 2015-12-27 22:09:03
 comments: true
 tags: [django]
+description: "今天实现了一个难题，就是在Django中实现子查询。 今天碰到一个问题: 一个表叫做answers一个叫category。 answer中有个category的外键，用来对应answer是哪个category的。 我现在获得了所有的category，但是也想获得每个category的回答数."
 ---
 
 今天实现了一个难题，就是在Django中实现子查询。      

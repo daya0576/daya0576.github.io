@@ -3,6 +3,7 @@ title: 树的可视化 - Python anytree 实现
 categories:
 - PYTHON
 date: 2021-01-24 15:10:08
+description: "Python 中有个很酷的第三方包叫做 anytree，全名 Any Python Tree Data，i.e. 期望用来表示任何树的数据结构。 而其中的可视化功能，每次都令人印象深刻。这篇文章简单分享，个人解决问题的思考路径 & 简易实现～ 1 问题拆解 一开始看到这个问题，可能有些没有头绪。"
 ---
 
 

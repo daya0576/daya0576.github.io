@@ -5,6 +5,7 @@ categories:
 - PYTHON
 series: 
 - python
+description: "用了这么多年 django，原来其中强大的 ORM 即 metaclass 的一种最佳实践，让我们一探其中的奥秘吧✨ p.s. 文本默认你对 Django 的 ORM 已有一定的概念了解与实践～ 《浅谈 Python Metaclass（上）：type 与 object 原理介绍》 继承关系"
 ---
 
 

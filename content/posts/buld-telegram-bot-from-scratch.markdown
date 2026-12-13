@@ -5,6 +5,7 @@ description: "手把手教你用 Python 与免费 Serverless 服务零成本开�
 keywords: ["Telegram 机器人", "Telegram Bot 教程", "Python", "零成本部署"]
 categories:
 - PYTHON
+seoTitle: "Python 零成本开发与部署 Telegram 机器人完整教程"
 ---
 
 春节放假在家，写了一个 [和风天气 API](https://dev.qweather.com) 的 [Telegram 天气预报机器人](https://github.com/daya0576/he-weather-bot)🤖️ - 根据用户精准定位查询实时天气，并支持每日的定时自动播报。    

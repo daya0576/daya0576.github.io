@@ -5,6 +5,7 @@ date: 2017-07-31 20:59:46
 comments: true
 categories:
 - PYTHON
+description: "近日常常python的编码问题纠缠的生活不能自理. 昨天终于静下心来看了看文档, 把Python3中的编码搞清, 用这篇文章分享记录一下(包括utf-8的原理). 提示: 下文中都是以python3为栗子🌰. 因为python3慢慢变成主流。"
 ---
 
 近日常常python的编码问题纠缠的生活不能自理. 昨天终于静下心来看了看文档, 把Python3中的编码搞清, 用这篇文章分享记录一下**(包括utf-8的原理)**.    

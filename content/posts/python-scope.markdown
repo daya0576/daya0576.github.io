@@ -4,6 +4,7 @@ title: "Python - Note of Variable Scope"
 date: 2017-02-20 09:34:57
 comments: true
 tags: [scope, python]
+description: "Watched an awesome video about python scope: My clear summery of the video:"
 ---
 
 

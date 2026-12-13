@@ -4,6 +4,7 @@ title: "Django ORM的多对多关系 (每个关系有附加的属性)"
 date: 2017-04-06 20:44:02
 comments: true
 tags: [django]
+description: "最近写公司的业务代码, 碰到这么一个问题: 一个User对应多个Account, 而每个Account又可以分享给多个user, 典型的多对多的关系. 但问题在于每个关系, 都有一个permissionsharing的属性: 0: 只读 / 1: 读写 / 2: 自身创建."
 ---
 
 最近写公司的业务代码, 碰到这么一个问题:      

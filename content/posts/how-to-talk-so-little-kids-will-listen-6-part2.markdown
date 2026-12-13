@@ -7,6 +7,7 @@ series:
 categories:
 - 读书
 - 育儿
+description: "That parenting is an art, not a science. And that I’d better not get too smug. 本文为《How to Talk So Little Kids Will Listen》第二部分的阅读笔记（15/15）。"
 ---
 
 > That parenting is an art, not a science. And that I’d better not get too smug.

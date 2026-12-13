@@ -5,6 +5,7 @@ series:
 - yearly
 categories:
 - 个人相关
+description: "目标回顾 O1：工作・事业 ✅ KR1：运维 -> 考取 AWS SysOps Administrator 证书 ✅ KR2：开发 -> 开启一个开源项目 ⚠️ KR3：口语 -> 每个月 10 小时的英文口语练习 O2：学习・成长 ⚠️ KR1： 乒乓球爱聚网积分上 1700"
 ---
 
 # 目标回顾

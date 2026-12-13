@@ -3,6 +3,7 @@ title: 关于 Java 字符串的秘密
 date: 2022-04-09 14:37:58
 categories:
 - JAVA 
+description: "最近对 java 字符串（java.lang.String）的部分行为感到困惑，抽空查阅资料后豁然开朗。忍不住写一篇博客纪念一下 一、不变性 从源码中不难看出： class 用 final 修饰：不能被继承 & override value 变量是 final + private"
 ---
 
 最近对 java 字符串（`java.lang.String`）的部分行为感到困惑，抽空查阅资料后豁然开朗。忍不住写一篇博客纪念一下

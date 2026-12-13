@@ -3,6 +3,7 @@ title: "Python Dataclass 工作原理"
 date: 2026-01-02T10:05:17+08:00
 categories:
 - PYTHON
+description: "近日 PyCoder's Weekly newsletter 中看到的一篇好文章，简单分享一下阅读的笔记。 基本概念 从下面的代码不难看出，dataclass 作为一个装饰器，接受用户自定义的类 cls 作为参数，进行一顿改动后返回。"
 ---
 
 近日 [PyCoder's Weekly](https://pycoders.com/issues/715) newsletter 中看到的一篇好文章，简单分享一下阅读的笔记。

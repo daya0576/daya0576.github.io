@@ -6,6 +6,9 @@ series:
 categories:
 - 派派
 - 育儿
+noindex: true
+sitemap:
+  disable: true
 ---
 
 当小月龄的宝宝在半夜三点半醒来不睡觉，还冲着疲惫不堪的你兴奋地微笑时，只有疯狂地购物才能安抚崩溃破碎的内心。

@@ -3,6 +3,7 @@ title: 限流还能这么玩 - Netflix 权重限流新思路
 categories:
 - SRE
 date: 2020-11-24 15:23:10
+description: "上上周在 sre weekly 上读了一篇文章：《Keeping Netflix Reliable Using Prioritized Load Shedding》（Netflix 出品，必数精品XD），有种耳目一新的感觉，特此在清理草稿的时候记录一下读后感。"
 ---
 
 
