@@ -6,6 +6,9 @@ series:
 categories:
 - 派派
 - 育儿
+noindex: true
+sitemap:
+  disable: true
 ---
 
 > 你只是暂时不理他，并没有不管他

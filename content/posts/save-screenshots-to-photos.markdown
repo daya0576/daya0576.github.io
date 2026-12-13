@@ -6,6 +6,7 @@ categories:
 - APPLE
 - 奇技淫巧
 date: 2019-07-30 10:58:01
+seoTitle: "macOS 截图自动保存到系统相册（Photos）教程：基于自带 Automator"
 ---
 
 

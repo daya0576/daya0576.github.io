@@ -4,6 +4,7 @@ date: 2022-05-04 15:50:31
 tags:
 categories:
 - JAVA
+description: "第四次尝试 vim 作为主力编程失败，挫败之余分享近期发现的若干 ide 小技巧（适用 intellij idea，pycharm，etc.） 5 Tips： Tip1: 如何在终端打开仓库 Toolbox 中修改 scripts location 后。"
 ---
 
 

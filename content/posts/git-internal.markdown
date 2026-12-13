@@ -6,6 +6,7 @@ comments: true
 tags: [git]
 categories:
 - SRE
+description: "最近YouTube上看到Gitlab频道的一个视频: Git Internals - How Git Works - Fear Not The SHA! 感觉打开了新世界的大门🤩😍🤣. 用这篇博客记录一下感悟和思考, 希望你看完之后, 对下边这张图会有更深的理解."
 ---
 
 最近YouTube上看到Gitlab频道的一个视频: [Git Internals - How Git Works - Fear Not The SHA!](https://www.youtube.com/watch?v=P6jD966jzlk)   

@@ -8,6 +8,7 @@ categories:
 - Pi
 series:
 - Pi
+seoTitle: "Pi Durable 原理解析与使用指南（AI Agent 持久化 Harness 框架）"
 ---
 
 > https://earendil.com/posts/pi-durable/

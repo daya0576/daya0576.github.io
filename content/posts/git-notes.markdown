@@ -4,6 +4,7 @@ title: "Notes of Atlassian git tutorial"
 date: 2016-07-05 14:18:24
 comments: true
 tags: [git, study]
+description: "Although we have powerful tools such as sourcetree, learning the details of git is still very necessary. I found a fantastic tutorial: 。"
 ---
 
 Although we have powerful tools such as sourcetree,    

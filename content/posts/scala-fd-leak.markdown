@@ -4,6 +4,7 @@ date: 2024-02-24 15:49:27
 categories:
 - SRE
 tags:
+description: "Recently, we discovered some unexpected autoscaling EC2_INSTANCE_TERMINATE events in our Scala system: \"instance was taken out of service in"
 ---
 
 Recently, we discovered some unexpected autoscaling EC2_INSTANCE_TERMINATE events in our Scala system: "instance was taken out of service in response to an ELB system health check failure".

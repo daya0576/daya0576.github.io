@@ -4,6 +4,7 @@ title: "Django 性能优化官方文档笔记(主要针对ORM)"
 date: 2017-05-04 1:34:09
 comments: true
 tags: [django, orm]
+description: "最近看了django关于性能优化的文档: 链接🔗 整理了一下笔记, 并写下几点比较深的感触和我优化django代码的总结. 你的时间才是最宝贵的: 文档里的这句话还是挺有意思的(自己的时间和性能优化的trade-off): Your own time is a valuable"
 ---
 
 最近看了django关于性能优化的文档: [链接🔗](https://docs.djangoproject.com/en/2.1/topics/db/optimization/)    

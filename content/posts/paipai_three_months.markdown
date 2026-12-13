@@ -6,6 +6,9 @@ categories:
 - 育儿
 series: 
 - paipai
+noindex: true
+sitemap:
+  disable: true
 ---
 
 > Do not Be Sorry ... Be Better!

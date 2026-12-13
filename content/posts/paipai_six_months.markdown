@@ -6,6 +6,9 @@ series:
 categories:
 - 派派
 - 育儿
+noindex: true
+sitemap:
+  disable: true
 ---
 
 # 派派半岁啦

@@ -4,6 +4,7 @@ title: "Henry's Awesome Summary of Perl"
 date: 2016-09-20 09:52:18
 comments: true
 tags: [unsw]
+description: "My summary of Perl in semester 16s2 of (COMP2041 COMP9041) in UNSW. My note of lectures, it was a mess and not well organized."
 ---
 
 My summary of Perl in semester 16s2 of (COMP2041|COMP9041) in UNSW.    

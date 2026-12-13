@@ -4,6 +4,7 @@ title: "Octopress `rake&nbsp;generate` 命令的大提速🚀"
 date: 2017-08-12 17:11:12
 comments: true
 tags: [Octopress]
+description: "这个博客是三四年前用Octopress框架搭的, 老年人的博客, 哈哈. 但是用久了之后有个问题很困扰我: 文章多了之后, 每次运行rake generate要很久. 分享一个小技巧: 可以大大提高了rake generate的速度(12.93s → 1.37s)。"
 ---
 
 这个博客是三四年前用Octopress框架搭的, 老年人的博客, 哈哈.    

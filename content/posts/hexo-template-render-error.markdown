@@ -3,6 +3,7 @@ title: Hexo - Template render error(Solved!!)
 date: 2019-03-03 13:09:25
 tags:
   - hexo
+description: "Moving my blog from Octopress to Hexo for almost half a year, everything is quit user-friendly(docs, writing experience, etc.)。"
 ---
 
 Moving my blog from Octopress to Hexo for almost half a year, everything is quit user-friendly(docs, writing experience, etc.), except the `Template render error` caused by [invisible zero width characters](https://en.wikipedia.org/wiki/Zero-width_space), e.g. `\u2028`!!!   

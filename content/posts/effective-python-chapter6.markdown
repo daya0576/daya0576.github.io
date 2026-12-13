@@ -4,6 +4,7 @@ title: "Note of 《Effective Python》(第六章)"
 date: 2017-02-13 12:18:54
 comments: true
 tags: [python]
+description: "记得以前上大学的时候, 去图书馆借了一本《代码简洁之道》. 虽然大部分的内容都忘得差不多了, 但里边的一些思想至今还是收益颇深. 最近开始看一本书叫做《Effective Python: 59 Specific Ways to Write Better Python》。"
 ---
 
 记得以前上大学的时候, 去图书馆借了一本《代码简洁之道》. 虽然大部分的内容都忘得差不多了, 但里边的一些思想至今还是收益颇深.     

@@ -5,6 +5,7 @@ series:
 - yearly
 categories:
 - 个人相关
+description: "工作 这就好似一艘一直在一条固定航线上前行的船，突然有一天偏离了原来的方向，如果舵手还没想好往哪里去时，这艘船可能会随波逐流一阵子。 2025 年中，加入外企一年半后，所在的上海团队受到公司全球调整影响而“解散”（详见 Postmortem of My Journey at Autodesk）。"
 ---
 
 ![](/images/blog/global/17712516041859.jpg)

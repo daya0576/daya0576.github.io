@@ -5,6 +5,7 @@ description: "家庭 Homelab 自部署与内网穿透实战：对比 Cloudflare 
 keywords: ["Surge Ponte", "Surge", "Cloudflare Tunnel", "家庭自部署", "Homelab", "内网穿透", "Home Assistant"]
 categories:
 - 硬件
+seoTitle: "家庭 Homelab 自部署与内网穿透实践：Surge Ponte vs Cloudflare Tunnel"
 ---
 
 通过自部署（Self-Hosted），你可以使用 [Bitwarden](https://bitwarden.com/) 取代 1Password 丝滑地管理所有密钥；使用 [Transmission](https://transmissionbt.com/) 随时随地一键下载喜欢的 pt 电影；使用 [Home Assistant](https://www.home-assistant.io/) 管理家中所有智能设备并远程控制...

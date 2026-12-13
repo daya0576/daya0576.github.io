@@ -138,8 +138,12 @@
   {{- end -}}
 
   {{- /* Additional SEO meta tags */ -}}
+  {{- $isNoindex := or (eq .Kind "404") .Params.noindex (in .RelPermalink "/series/paipai") (in .RelPermalink "/categories/%E6%B4%BE%E6%B4%BE") (in .RelPermalink "/categories/派派") -}}
   {{- if eq .Kind "404" }}
   <meta name="robots" content="noindex, nofollow" />
+  {{- else if $isNoindex }}
+  <meta name="robots" content="noindex, follow" />
+  <meta name="googlebot" content="noindex, follow" />
   {{- else }}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow" />

@@ -4,6 +4,7 @@ date: 2025-10-05T20:00:00+08:00
 categories:
 - SRE
 - CAREER
+description: "Sometimes when you lose, you win. As an SRE (Site Reliability Engineer), switching jobs is extremely risky - comparing it to a production change"
 ---
 
 > Sometimes when you lose, you win.

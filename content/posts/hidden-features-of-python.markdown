@@ -4,6 +4,7 @@ title: "hidden features of Python笔记"
 date: 2014-11-18 11:30:26
 comments: true
 tags: [study, python]
+description: "最近看了关于python的两个很不错的资料 1. PEP 8 （Style Guide for Python Code） 1. Hidden features of Python [closed] 做一下第二个的笔记 加深印象 Quick links to answers: Argument"
 ---
 
 ## 最近看了关于python的两个很不错的资料 

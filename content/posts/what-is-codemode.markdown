@@ -8,6 +8,7 @@ categories:
 - Pi
 series:
 - Pi
+seoTitle: "什么是 Codemode？Pi 1.0 用代码沙箱编排 MCP 工具的设计解析"
 ---
 
 > https://lucumr.pocoo.org/2026/10/6/codemode/

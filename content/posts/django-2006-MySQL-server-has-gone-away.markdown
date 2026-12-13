@@ -3,6 +3,7 @@ title: Django (2006, 'MySQL server has gone away') 本地重现与解决
 date: 2018-08-24 15:34:44
 categories:
 - PYTHON
+description: "最近我们的Django项目供Java Sofa应用进行tr调用时, 经常会出现一个异常: django.db.utils.OperationalError: (2006, 'MySQL server has gone away'). 本文记录了分析, 本地重现与解决此问题的全过程."
 ---
 
 

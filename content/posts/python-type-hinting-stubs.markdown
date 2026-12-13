@@ -4,6 +4,7 @@ date: 2023-05-03 21:05:49
 tags:
 categories:
 - PYTHON
+description: "Pyright 作为一款功能强大的静态类型检查器，深得我心。但近日使用 SQLAlchemy 时，Pyright 提示的类型检查报错，却让我陷入困扰。 本篇文章将简单分享解决思路以及背后的原理。"
 ---
 
 Pyright 作为一款功能强大的静态类型检查器，深得我心。但近日使用 SQLAlchemy 时，Pyright 提示的类型检查报错，却让我陷入困扰。

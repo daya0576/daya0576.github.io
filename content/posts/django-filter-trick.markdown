@@ -4,6 +4,7 @@ title: "Django filter 的一个令人震惊的小细节, 不转不是中国人!(
 date: 2017-05-04 9:40:57
 comments: true
 tags: [django]
+description: "最近在看django的官方文档的时候, 看到filter()需要注意的地方: Blog.objects.filter(cond1, cond2) 和 Blog.objects.filter(cond1).filter(cond2))的结果竟然不同. 仔细看了许久才明白其中的差异。"
 ---
 
 最近在看django的官方文档的时候, 看到filter()需要注意的地方:   

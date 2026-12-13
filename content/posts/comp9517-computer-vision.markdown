@@ -4,6 +4,7 @@ title: "COMP9517 Computer Vision 16s2"
 date: 2016-08-13 18:43:28
 comments: true
 tags: [unsw]
+description: "The second term of my master degree in unsw. This blog is sharing my experience of COMP9517 Computer Vision in 2016s2 Share your experience about"
 ---
 
 

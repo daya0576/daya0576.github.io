@@ -3,6 +3,7 @@ title: 解决关于 UML 类图在心中深藏多年的若干疑惑
 categories:
 - JAVA
 date: 2020-05-02 01:47:11
+description: "UML (Unified Modeling Language) is a graphical language for modeling the structure and behavior of object-oriented systems. 最近在学习经典的设计模式。"
 ---
 
 

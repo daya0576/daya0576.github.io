@@ -7,6 +7,9 @@ series:
 categories:
 - 派派
 - 育儿
+noindex: true
+sitemap:
+  disable: true
 ---
 
 在“大厂”工作过多年，落下了病根，对自己对身边最亲近的人也过于*苛刻*，不自觉地伤害他们。

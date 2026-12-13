@@ -3,6 +3,7 @@ title: Annotation(Decorator) 在 Java & Python 中的应用
 date: 2020-06-21 15:33:29
 categories:
 - JAVA
+description: "背景：最近在工作中发现我们 SRE 的某个 java 项目中，存在大量 annotation 的应用，虽然 java 的注解与 python 的装饰器语法非常类似，但在原理上肯定千差万别。 为了不甘一直处在一知半解的状态，所以这个周末准备全面学习一下对应语法与原理。"
 ---
 
 

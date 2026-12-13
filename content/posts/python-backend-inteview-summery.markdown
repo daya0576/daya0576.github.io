@@ -5,6 +5,7 @@ date: 2017-02-23 08:04:32
 tags: [python, inteview, shanghai]
 categories:
 - CAREER
+description: "这篇文章主要有两个目的: 1) 总结自己回国一周, 在上海找工作的经历. 2) 为准备在上海寻找Python工作的小伙伴的一些参考和建议. ps. 本人渣渣, 文中也都是主观的观点, 看看开心就好, 不喜勿喷. Introduction 在尴尬的二月份毕业了, 虽然遗憾错过了校招。"
 ---
 
 这篇文章主要有两个目的:    

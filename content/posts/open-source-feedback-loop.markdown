@@ -5,6 +5,7 @@ tags:
 categories:
 - 独立开发
 - PYTHON
+description: "Hi 好久不见～ 最近几个月沉迷于与游戏《Against The Storm》，与开发一款 web app，叫做：Beaver Habit Tracker 开发个人开源项目的过程，就如同我新购入的 Mac Mini 在导出 4K 视频时，跑满了 GPU 并忍不住开始兴奋的吼叫！"
 ---
 
 Hi 好久不见～ 最近几个月沉迷于与游戏《Against The Storm》，与开发一款 web app，叫做：[Beaver Habit Tracker](https://github.com/daya0576/beaverhabits)
