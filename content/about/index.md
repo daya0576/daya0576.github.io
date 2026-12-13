@@ -1,11 +1,12 @@
 ---
 title: "关于我"
-description: "Henry Z - SRE 工程师，Python 开发者，奶爸，乒乓球爱好者。分享技术、育儿和生活。"
+seoTitle: "关于我 · Henry Zhu (daya0576)"
+description: "Henry Zhu (daya0576) - 上海 SRE 工程师，Python 开发者，Beaver Habit Tracker 作者，奶爸，乒乓球爱好者。分享技术、育儿和生活。"
 date: 2025-08-27T09:06:59+08:00
 toc: false
 comments: false
 rain_interactive: true
-keywords: ["SRE", "Python", "Site Reliability Engineer", "奶爸", "乒乓球", "Table Tennis", "技术博客"]
+keywords: ["Henry Zhu", "daya0576", "Beaver Habit Tracker", "SRE", "Python", "Site Reliability Engineer", "奶爸", "乒乓球", "Table Tennis", "技术博客"]
 ---
 
 ## 快问快答

@@ -6,7 +6,7 @@
   {{- /* Page Title */ -}}
   <title>
     {{- if not .IsHome -}}
-      {{ .Title }} - {{ $.Site.Title }}
+      {{ or .Params.seoTitle .Title }} - {{ $.Site.Title }}
     {{- else -}}
       {{ $.Site.Title }} - {{ $.Site.Params.description }}
     {{- end -}}
@@ -24,6 +24,8 @@
   {{- /* Keywords */ -}}
   {{- if .Params.tags -}}
     <meta name="keywords" content="{{ delimit .Params.tags ", " }}" />
+  {{- else if .Params.keywords -}}
+    <meta name="keywords" content="{{ delimit .Params.keywords ", " }}" />
   {{- else if $.Site.Params.keywords -}}
     <meta name="keywords" content="{{ delimit $.Site.Params.keywords ", " }}" />
   {{- end -}}
@@ -63,7 +65,7 @@
   {{- /* Open Graph Tags */ -}}
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
   <meta property="og:url" content="{{ .Permalink }}" />
-  <meta property="og:title" content="{{ if not .IsHome }}{{ .Title }}{{ else }}{{ $.Site.Title }}{{ end }}" />
+  <meta property="og:title" content="{{ if not .IsHome }}{{ or .Params.seoTitle .Title }}{{ else }}{{ $.Site.Title }}{{ end }}" />
   {{- if .Description -}}
     <meta property="og:description" content="{{ .Description }}" />
   {{- else if .IsPage -}}

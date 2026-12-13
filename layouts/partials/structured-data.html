@@ -21,6 +21,7 @@
       "sameAs": [
         "https://github.com/{{ $.Site.Params.social.github }}",
         "https://www.linkedin.com/in/{{ $.Site.Params.social.linkedin }}/",
+        "https://cn.linkedin.com/in/{{ $.Site.Params.social.linkedin }}",
         "https://x.com/{{ $.Site.Params.social.twitter }}",
         "https://youtube.com/{{ $.Site.Params.social.youtube }}",
         "https://instagram.com/{{ $.Site.Params.social.instagram }}"
@@ -46,6 +47,7 @@
     "sameAs": [
       "https://github.com/{{ $.Site.Params.social.github }}",
       "https://www.linkedin.com/in/{{ $.Site.Params.social.linkedin }}/",
+      "https://cn.linkedin.com/in/{{ $.Site.Params.social.linkedin }}",
       "https://x.com/{{ $.Site.Params.social.twitter }}",
       "https://youtube.com/{{ $.Site.Params.social.youtube }}",
       "https://instagram.com/{{ $.Site.Params.social.instagram }}"
@@ -189,7 +191,7 @@
   {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "name": "{{ .Title }}",
+    "name": "{{ or .Params.seoTitle .Title }}",
     "url": "{{ .Permalink }}",
     "description": "{{ if .Description }}{{ .Description }}{{ else }}{{ .Summary | plainify }}{{ end }}",
     "inLanguage": "{{ $.Site.Language.Locale }}",
@@ -211,6 +213,7 @@
       "sameAs": [
         "https://github.com/{{ $.Site.Params.social.github }}",
         "https://www.linkedin.com/in/{{ $.Site.Params.social.linkedin }}/",
+        "https://cn.linkedin.com/in/{{ $.Site.Params.social.linkedin }}",
         "https://x.com/{{ $.Site.Params.social.twitter }}",
         "https://youtube.com/{{ $.Site.Params.social.youtube }}",
         "https://instagram.com/{{ $.Site.Params.social.instagram }}"
