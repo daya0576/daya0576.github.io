@@ -1,6 +1,8 @@
 ---
 title: "读 Pi Durable"
 date: 2026-10-03T06:47:56+08:00
+description: "快速解析 Pi Durable 的核心原理与使用方式：什么是 Pi Durable 与 Agent Harness 框架、多端并发操作、长对话持久化与进程故障自动恢复机制。"
+keywords: ["Pi Durable", "Pi 1.0", "Agent Harness", "AI Agent", "持久化运行"]
 categories:
 - AI
 - Pi

@@ -1,6 +1,8 @@
 ---
 title: 零成本打造 Telegram 机器人指北
 date: 2021-02-21 15:42:05
+description: "手把手教你用 Python 与免费 Serverless 服务零成本开发并部署 Telegram 机器人：包含 BotFather 申请、定位查询、定时推送与 Webhook 部署教程。"
+keywords: ["Telegram 机器人", "Telegram Bot 教程", "Python", "零成本部署"]
 categories:
 - PYTHON
 ---

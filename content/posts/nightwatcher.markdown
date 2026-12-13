@@ -1,6 +1,8 @@
 ---
 title: "Nightwatcher - A Simple IP Camera Viewer 🦇"
 date: 2025-08-11T19:45:19+08:00
+description: "Nightwatcher is an open-source Python RTSP & IP camera viewer for baby monitoring and home cameras, with HomeKit, Home Assistant, and low-latency live streaming."
+keywords: ["Nightwatcher", "IP camera viewer", "RTSP viewer", "baby monitor", "Home Assistant", "Python"]
 categories:
 - PYTHON
 - 开源
