@@ -1,6 +1,8 @@
 ---
 title: "分享我的家庭自部署实践"
 date: 2025-02-28T15:57:50+08:00
+description: "家庭 Homelab 自部署与内网穿透实战：对比 Cloudflare Tunnel 与 Surge Ponte 网关组网方案（同城 <5ms 低延迟直连），并自托管 Vaultwarden、Home Assistant 与 Transmission。"
+keywords: ["Surge Ponte", "Surge", "Cloudflare Tunnel", "家庭自部署", "Homelab", "内网穿透", "Home Assistant"]
 categories:
 - 硬件
 ---

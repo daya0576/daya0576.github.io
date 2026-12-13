@@ -22,8 +22,16 @@
   {{- end -}}
 
   {{- /* Keywords */ -}}
-  {{- if .Params.tags -}}
-    <meta name="keywords" content="{{ delimit .Params.tags ", " }}" />
+  {{- $kw := slice -}}
+  {{- if .IsPage -}}
+    {{- range .Params.keywords -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- range .Params.tags -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- range .Params.categories -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- range .Params.series -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- $kw = $kw | uniq -}}
+  {{- end -}}
+  {{- if gt (len $kw) 0 -}}
+    <meta name="keywords" content="{{ delimit $kw ", " }}" />
   {{- else if .Params.keywords -}}
     <meta name="keywords" content="{{ delimit .Params.keywords ", " }}" />
   {{- else if $.Site.Params.keywords -}}
@@ -38,8 +46,9 @@
   <link rel="canonical" href="{{ .Permalink }}" />
   {{- end }}
 
-  {{- /* RSS/Atom Feed */ -}}
+  {{- /* RSS/Atom Feed & LLMs.txt */ -}}
   <link rel="alternate" type="application/atom+xml" title="{{ $.Site.Title }}" href="{{ "atom.xml" | absURL }}" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="{{ "llms.txt" | absURL }}" />
 
   {{- /* Identity Verification Links */ -}}
   {{- with $.Site.Params.social.github }}
@@ -47,6 +56,7 @@
   {{- end }}
   {{- with $.Site.Params.social.linkedin }}
   <link rel="me" href="https://www.linkedin.com/in/{{ . }}/" />
+  <link rel="me" href="https://cn.linkedin.com/in/{{ . }}" />
   {{- end }}
   {{- with $.Site.Params.social.twitter }}
   <link rel="me" href="https://x.com/{{ . }}" />
@@ -103,6 +113,11 @@
       <meta property="article:author" content="{{ . }}" />
     {{- else -}}
       <meta property="article:author" content="{{ $.Site.Params.author.name }}" />
+    {{- end -}}
+    {{- with .Params.categories -}}
+      {{- if gt (len .) 0 -}}
+        <meta property="article:section" content="{{ index . 0 }}" />
+      {{- end -}}
     {{- end -}}
     {{- with .Params.tags -}}
       {{- range . -}}

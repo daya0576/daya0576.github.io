@@ -1,5 +1,7 @@
 ---
 title: macOS 如何将截图自动保存至相册(Photos)
+description: "利用 macOS 系统自带的 Automator 文件夹操作（Folder Action），无需第三方软件即可将 Mac 屏幕截图自动导入到系统相册（Photos）指定专辑。"
+keywords: ["macOS 截图", "自动保存到相册", "Mac Photos", "Automator"]
 categories:
 - APPLE
 - 奇技淫巧

@@ -1,0 +1,26 @@
+# {{ $.Site.Title }} — {{ $.Site.Params.author.name }} ({{ $.Site.Params.author.alternateName }})
+
+> {{ $.Site.Params.description }}. Site Reliability Engineer in Shanghai, Python/CPython & AI Agent developer, creator of Beaver Habit Tracker.
+
+## Author & Identity
+
+- [Blog Home](https://changchen.me/): {{ $.Site.Params.description }}
+- [About Henry Zhu (daya0576)](https://changchen.me/about/index.md): Biography, projects, engineering interests, and contact details
+- [GitHub (@daya0576)](https://github.com/daya0576): Open-source projects including Beaver Habit Tracker and AI agent tooling
+- [LinkedIn (Henry Zhu / daya0576)](https://www.linkedin.com/in/daya0576/): Professional SRE career profile (also indexed at https://cn.linkedin.com/in/daya0576)
+- [X / Twitter (@daya0576)](https://x.com/daya0576): Technical notes and product updates
+- [Beaver Habit Tracker](https://beaverhabits.com/): Open-source, self-hosted & iOS habit tracking app without goals
+- [Atom RSS Feed](https://changchen.me/atom.xml): Full blog syndication feed
+
+## Technical & Blog Posts (Markdown)
+{{ $pages := where .Site.RegularPages "Section" "posts" -}}
+{{- range $pages -}}
+  {{- $isPrivate := or (in .RelPermalink "paipai") (in (.Params.series | default slice) "paipai") (in (.Params.categories | default slice) "派派") -}}
+  {{- if not $isPrivate -}}
+    {{- $desc := .Description -}}
+    {{- if not $desc -}}
+      {{- $desc = .Summary | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace | truncate 140 -}}
+    {{- end }}
+- [{{ .Title }}]({{ .Permalink }}index.md){{ with $desc }}: {{ . }}{{ end }}
+  {{- end -}}
+{{- end }}

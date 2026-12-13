@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Henry's Feedback of UNSW COMP6714 16s2"
+description: "Course review, study notes, project tips, and final exam preparation experience for UNSW COMP6714 Information Retrieval and Web Search."
 date: 2016-07-31 20:02:22
 comments: true
-tags: [unsw]
+tags: [unsw, comp6714]
 ---
 
 The second term of my master degree in UNSW         

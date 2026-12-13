@@ -1,6 +1,8 @@
 ---
 title: "读 What is Codemode"
 date: 2026-10-18T10:21:54+08:00
+description: "解读 Armin Ronacher 在 Pi 1.0 中引入的 Codemode 设计：为什么让 Coding Agent 在沙箱里写代码编排 MCP 工具，比把大量工具常驻上下文更高效。"
+keywords: ["Codemode", "Pi 1.0", "MCP", "Coding Agent", "Armin Ronacher"]
 categories:
 - AI
 - Pi

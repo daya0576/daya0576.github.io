@@ -1,6 +1,8 @@
 ---
 title: "iMessage x Pi Durable"
 date: 2026-10-25T10:00:00+08:00
+description: "记录将自研 iMessage AI 助手 pi-imessage 迁移至 Pi Durable 的架构实践，详解可视化 Web UI 与一次完整 Agent 请求的内部运行流程。"
+keywords: ["Pi Durable", "pi-imessage", "iMessage Bot", "AI Agent", "Harness"]
 categories:
 - AI
 - Pi
