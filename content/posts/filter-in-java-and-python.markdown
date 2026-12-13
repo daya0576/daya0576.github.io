@@ -3,6 +3,7 @@ title: "在 Java & Python 中，如何优雅的筛选一堆苹果\U0001F914"
 date: 2020-07-04 19:14:25
 categories:
 - JAVA
+description: "最近在看《Java 8实战》这本书，第一部分讲了很多函数式编程与 lambda 匿名函数的应用，不禁让我想起了以前写 python 对应的实现。 需求： 在一堆苹果中，筛选出重量大于 100g 的苹果🍎。"
 ---
 
 

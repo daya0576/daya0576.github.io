@@ -6,6 +6,7 @@ comments: true
 tags: [ele, django, database]
 categories:
 - CAREER
+description: "之前在上海面试后端开发的时候, 面试官问了一个数据库相关的问题: 有这么一张表: 里边存着所有用户的登录信息, 例如用户名和登录时间. 请问如何找出所有用户最近登录的记录呢? sql: 用sql其实很简单, 就是先按时间排个序, 再按用户id groupby一下就行了."
 ---
 
 之前在上海面试后端开发的时候, 面试官问了一个数据库相关的问题:   

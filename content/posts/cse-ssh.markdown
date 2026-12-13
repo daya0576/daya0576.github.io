@@ -4,6 +4,7 @@ title: "SSH to UNSW CSE Server Without Password"
 date: 2016-08-19 21:56:56
 comments: true
 tags: [cse, unsw]
+description: "It's so painful to input password every time login to cse server, so this article will show u how to ssh cse server without password."
 ---
 
 It's so painful to input password every time login to cse server, so this article will show u how to ssh cse server without password.    

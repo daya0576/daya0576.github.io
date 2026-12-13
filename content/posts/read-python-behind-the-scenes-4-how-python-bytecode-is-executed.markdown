@@ -6,6 +6,7 @@ categories:
 - Python
 series:
 - CPython
+description: "上一章我们从源码中了解到：如果 pyc 文件存在，CPython 会跳过编译，直接加载文件中 code object，丢给 _PyEval_EvalFrameDefault() 运行（Python/ceval.c）。 这个函数是整个 CPython VM 的核心。"
 ---
 
 > https://tenthousandmeters.com/blog/python-behind-the-scenes-4-how-python-bytecode-is-executed/

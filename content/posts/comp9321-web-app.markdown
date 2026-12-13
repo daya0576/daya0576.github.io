@@ -4,6 +4,7 @@ title: "comp9321 Web Application 16s1"
 date: 2016-03-17 12:20:52
 comments: true
 tags: [comp9321, unsw]
+description: "来unsw的第一个学期，选了四门课， 分别用四篇日志记录每门课程的心路历程。 这篇日志写的是 Web Applications Engineering Write down your experience about this course through this url:"
 ---
 
 >来unsw的第一个学期，选了四门课，    

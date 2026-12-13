@@ -4,6 +4,7 @@ date: 2025-03-23T09:46:36+08:00
 categories:
 - PYTHON
 - 开源
+description: "背景 I've also been looking for a habit tracker that just does habits. Closest I've found is Beaver Habit Tracker but its accessibility issues made"
 ---
 
 # 背景

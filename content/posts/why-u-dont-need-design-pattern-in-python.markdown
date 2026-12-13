@@ -3,6 +3,7 @@ title: Python 不需要设计模式？
 date: 2020-11-14 21:29:24
 categories:
 - PYTHON
+description: "前两个月拜读 《Head First 设计模式》这本书，同时系统性的重温 UML 相关的知识，但当笔者尝试将学到的知识复用到 python 时，突然发现似乎并不是那么的适配：例如 python 中并没有「接口」与「抽象类」等的概念🤔 观看一个 Pycon2017 的分享视频之后：《Why"
 ---
 
 

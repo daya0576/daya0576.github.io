@@ -4,6 +4,7 @@ title: "澳洲Dairy farmers酸奶各个口味评鉴"
 date: 2016-07-31 23:23:43
 comments: true
 tags: [yogurt, life]
+description: "Dairy farmers的酸奶真的是我这辈子吃过最好吃的酸奶， 最近150g的又半价了，每次都纠结买哪个口味，写个日志把每个口味记录下来，嘻嘻。 Coles 半价的活动： 各个口味 YELLOW BOX HONEY 一般吧，有点蜂蜜的味道，和原味没什么区别，勉强给个6分及格分。"
 ---
 
 Dairy farmers的酸奶真的是我这辈子吃过最好吃的酸奶，     

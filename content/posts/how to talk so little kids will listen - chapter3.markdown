@@ -7,6 +7,7 @@ series:
 categories:
 - 读书
 - 育儿
+description: "Tools for Resolving Conflict . . . Avoiding Combat on the Home Front — Replacing punishment with more peaceful, effective solutions 中午和派派吃完羊肉火锅。"
 ---
 
 > Tools for Resolving Conflict . . . Avoiding Combat on the Home Front

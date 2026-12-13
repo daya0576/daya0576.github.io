@@ -5,6 +5,7 @@ categories:
 - AI
 series:
 - ai_freshman
+description: "无意间看到的一篇文章，有种冬日喝了一碗鸡汤，一股暖流灌遍全身，分享给你一起品鉴。 EPD 作者发明的一个单词：EPD (Engineering, Product。"
 ---
 
 无意间看到的一篇文章，有种冬日喝了一碗鸡汤，一股暖流灌遍全身，分享给你一起品鉴。

@@ -6,6 +6,9 @@ categories:
 - 育儿
 series: 
 - paipai
+noindex: true
+sitemap:
+  disable: true
 ---
 
 > 每个孩子都是独特的，其发展速度不尽相同。

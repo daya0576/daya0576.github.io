@@ -6,6 +6,7 @@ categories:
 - Pi
 series:
 - Pi
+description: "Pi 作者选择加入 Earendil 后分享的文章，其中包含 开源项目商业化 的经历和思考，令人感触颇深，忍不住分享给大家。 名词解释 1. Pi：一个模块化的 AI agent 工具包，近期爆火的龙虾 Openclaw 就是基于 Pi 构建。"
 ---
 
 ![](/images/blog/global/17757783359245.jpg)

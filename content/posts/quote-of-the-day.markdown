@@ -4,6 +4,7 @@ date: 2022-05-05 22:51:07
 tags:
 categories:
 - SRE
+description: "周末读《TCP/IP详解》，学到一个非常神奇的协议：RFC 865 - Quote of the Day (QOTD) 协议简介 One quote of the day service is defined as a connection based application on TCP."
 ---
 
 周末读《TCP/IP详解》，学到一个非常神奇的协议：RFC 865 - Quote of the Day (QOTD) 

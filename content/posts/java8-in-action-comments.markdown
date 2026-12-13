@@ -3,6 +3,7 @@ title: 《Java 8 实战》读书笔记
 date: 2020-08-22 15:51:35
 categories:
 - JAVA
+description: "时光飞逝，还记得大二开始接触 java 时，那时主流的是 jdk1.6 与 eclipse 的天下。没想到转眼间 java8 也发布快六年了，其中 Lambda、方法引用、stream 这些新特性，每次看到都云里来雾里去。正好拜读一下《Java 8 实战》这本书一探究竟～ p.s."
 ---
 
 

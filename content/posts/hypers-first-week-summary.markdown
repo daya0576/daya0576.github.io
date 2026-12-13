@@ -6,6 +6,7 @@ comments: true
 tags: [work, hypers]
 categories:
 - CAREER
+description: "在Hypers宏路数据 HFA组(HyperS For Advertising)开始人生第一份工作, 职场小菜鸟的磕绊前行. 转眼一周就过去了, 特写下这篇日志记录总结一下每周的总结和反思. (DESC, 持续更新中...) 完结。"
 ---
 
 在Hypers宏路数据 HFA组(HyperS For Advertising)开始人生第一份工作, 职场小菜鸟的磕绊前行~~.    

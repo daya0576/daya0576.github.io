@@ -6,6 +6,7 @@ tags:
 categories:
   - SRE
 date: 2023-11-18 07:49:24
+description: "Service dependency failures are one of the leading causes of incidents. For example, when the database is hanging。"
 ---
 
 Service dependency failures are one of the leading causes of incidents. For example, when the `database` is hanging, most of the traffic should be handled by the `cache`. However, due to unnecessary hard dependency on the `database`, the service is completely down.

@@ -4,6 +4,7 @@ title: "APIStar - WERKZEUG(run_simple) 源码阅读笔记"
 date: 2018-02-23 11:20:49
 comments: true
 tags: [apistar, werkzeug]
+description: "上个月研究APIStar源码, 发现启动python app.py run用的是werkzeug的run_simple方法, 仔细读了一下, 感触颇深, 用这篇日志分享一下整个执行流程. 大致流程: (ps. 最好和下边的图一起看.) 1."
 ---
 
 上个月研究APIStar源码, 发现启动`python app.py run`用的是**werkzeug的run_simple**方法, 仔细读了一下, 感触颇深, 用这篇日志分享一下整个执行流程.       

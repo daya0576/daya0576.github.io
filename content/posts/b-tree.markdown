@@ -4,6 +4,7 @@ title: "<算法导论(3rd)>第十八章 - B Tree!"
 date: 2018-02-22 18:22:28
 comments: true
 tags: [算法导论, algorithm, btree]
+description: "之前学DBMS的时候接触到B Tree, 但当时懵懵懂懂我的对B Tree的操作也是一知半解. 今天看了书(主要是严谨的定义和完整的伪代码流程), 感触颇深, 以此博客记录一下. B Tree的定义: _(看上去这些定义好像很啰嗦没什么意思, 但花点时间搞清楚后。"
 ---
 
 之前学DBMS的时候接触到B Tree, 但当时懵懵懂懂我的对B Tree的操作也是一知半解.   

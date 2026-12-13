@@ -6,6 +6,7 @@ comments: true
 tags: [mysql, django, moobox, work]
 categories:
 - CAREER
+description: "在moobox工作了两个月，用这篇日志记录这段日子的技术点滴。 ps.虽然一直有这个计划，平时也会作笔记，但是到头来还是记得不太全， 就粗略的写一下好了。 Mysql 公司用的数据库是mysql，可惜自己对数据库的知识忘得差不多了，下面记录一些后来回忆起的sql用法。"
 ---
 
 

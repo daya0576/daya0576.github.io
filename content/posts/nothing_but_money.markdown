@@ -3,6 +3,7 @@ title: "除了钱一无所有"
 date: 2025-04-25T22:05:54+08:00 
 categories:
 - CAREER
+description: "Sometimes when you lose, you win. 想必大家最近都被 PayPal 上海裁员的消息刷屏了。巧合的是， Autodesk 也宣布了全球范围内裁员 9% 的消息，更巧的是博主恰巧在受影响之列 :p 昨日顺利收到赔偿款，落地为安。这篇文章将简单分享这段新的人生体验。"
 ---
 
 > Sometimes when you lose, you win.

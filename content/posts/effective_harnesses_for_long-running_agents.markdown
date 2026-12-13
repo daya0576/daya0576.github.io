@@ -6,6 +6,7 @@ categories:
 - AI
 series:
 - ai_freshman
+description: "在家带娃快十个月，孩子叫出了第一声“mama”，世界似乎也发生了天翻地覆的变化。为了在新时代重新学习“编程”，尝试漫无目的地阅读感兴趣的文章并记录“编程小白”学习的过程。 1. Spec-Driven Development（SDD） 相比于一问一答的 vibe coding。"
 ---
 
 ![](/images/blog/global/17712932866150.jpg)

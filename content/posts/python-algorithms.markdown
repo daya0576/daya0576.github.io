@@ -4,6 +4,7 @@ title: "那些年 用python刷过的面试算法题"
 date: 2017-02-13 15:32:09
 comments: true
 tags: [python, interview]
+description: "准备面试的过程中用Python写了一些的算法题, 用这篇日志记录一下. fibonacci数组: /blog/20160915/dynamic-programming/ Generating all possible permutations of a list 生成一个列表的所有组合."
 ---
 
 准备面试的过程中用Python写了一些的算法题, 用这篇日志记录一下.       

@@ -6,6 +6,7 @@ categories:
 - Pi
 series:
 - Pi
+description: "在过去的一年，Pi 是坚决的 MCP 抵制者（What if you don't need MCP at all?），原因一是由于大量的冗余描述信息占用了珍贵的上下文，二是难以扩展，三是无法自由组合。所以 Pi 的作者出于极简的原则。"
 ---
 
 > https://earendil.com/posts/you-said-no-mcp/

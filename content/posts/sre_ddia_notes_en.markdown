@@ -3,6 +3,7 @@ title: "Reading DDIA as an SRE"
 date: 2026-03-22T12:55:56+08:00
 categories:
 - SRE
+description: "Henry's DDIA Notes Over the past few weeks, to prepare for the system design interview。"
 ---
 
 ## Henry's DDIA Notes

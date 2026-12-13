@@ -6,6 +6,7 @@ categories:
 - Python
 series:
 - CPython
+description: "上两章中，我们讨论了 Python 代码运行与编译背后的故事。这一章将跟随一次代码执行，快速浏览源码。 CPython 源码 获取代码： 编译 CPython 运行测试： Note： 为什么在 macOS 中会出现 python.exe？ 因为 macOS 中文件不区分大小写。"
 ---
 
 上两章中，我们讨论了 Python 代码运行与编译背后的故事。这一章将跟随一次代码执行，快速浏览源码。

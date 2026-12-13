@@ -6,6 +6,7 @@ series:
 categories:
 - 读书
 - 育儿
+description: "Tools for Engaging Cooperation . . . Feelings Schmeelings, She Has to Brush Her Teeth — Getting kids to do what they have to do"
 ---
 
 > Tools for Engaging Cooperation . . . Feelings Schmeelings, She Has to Brush Her Teeth   

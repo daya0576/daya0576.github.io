@@ -4,6 +4,7 @@ title: "comp9041 Assignment2 Matelook Implementation"
 date: 2016-10-30 00:20:49
 comments: true
 tags: [comp9041, unsw]
+description: "This blog shares my experience of making a simple \"Facebook\" in two weeks: And this website is also the second assignment of UNSW COMP9041"
 ---
 
 

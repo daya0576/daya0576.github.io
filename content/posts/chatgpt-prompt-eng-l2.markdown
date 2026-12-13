@@ -2,6 +2,7 @@
 title: 你真的会使用 ChatGPT 吗？ | 第一章：Guidelines for Prompting
 tags:
 date: 2023-05-03 21:05:49
+description: "作为吴教主 Andrew Ng 的头号粉丝，怎能错过最新公开课《ChatGPT Prompt Engineering for Developers》。希望学完该课程后可以更好的“调教”大模型，避免其胡编乱造🤣 本篇文章整理了第一章 Guidelines 的重点。"
 ---
 
 作为吴教主 Andrew Ng 的头号粉丝，怎能错过最新公开课《ChatGPT Prompt Engineering for Developers》。希望学完该课程后可以更好的“调教”大模型，避免其胡编乱造🤣
