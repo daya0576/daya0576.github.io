@@ -113,6 +113,9 @@
       "name": "{{ $.Site.Params.author.name }}",
       "alternateName": "{{ $.Site.Params.author.alternateName }}",
       "url": "{{ $.Site.BaseURL }}",
+      {{- if eq .RelPermalink "/blog/20260823/optiver-referral/" }}
+      "worksFor": { "@type": "Organization", "name": "Optiver" },
+      {{- end }}
       "sameAs": [
         {{- range $i, $u := $sameAs -}}{{- if $i }}, {{ end }}"{{ $u }}"{{- end -}}
       ]
