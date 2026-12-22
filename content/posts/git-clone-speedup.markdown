@@ -3,7 +3,9 @@ title: git clone 大提速
 categories:
 - SRE
 date: 2022-02-04 10:40:35
-description: "不管是工作还是学习中，相信你经常遇到这要的窘境：执行 git clone 之后，不管是因为网速还是仓库过大，等你带薪拉屎结束，命令行还是龟速前行。 这篇博客简单分享几个提速小技巧⚡️⚡️⚡️ git clone 大提速 1. 设置 proxy 如果在大陆境内，可以暴力为终端配置代理端口： 2."
+seoTitle: "git clone 大仓库提速指南：--filter=blob:none、treeless clone 与浅克隆实测对比"
+keywords: ["git clone 提速", "blobless clone", "filter=blob:none", "shallow clone", "Git 性能优化"]
+description: "大仓库 git clone 耗时过长的实测提速方案：对比完整克隆、--depth=1 浅克隆、--filter=blob:none（Blobless）与 --filter=tree:0（Treeless）的底层原理、耗时差异及适用场景。"
 ---
 
 

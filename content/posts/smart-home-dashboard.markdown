@@ -4,7 +4,9 @@ date: 2022-03-27 17:03:38
 tags:
 categories:
 - 智能家居
-description: "周末突然想起许久前与朋友聊天，谈到他的家庭网络虽然是电信接入，但是质量堪忧总是时不时的“抽风”，最终却也不知是路由器还是宽带在捣鬼。 作为一名 SRE 每日在解决线上业务可观测的问题，突发奇想有没有可能针对自家的状况，也配置一个监控大盘？🤔 花了一天时间踩坑后初版如下。"
+seoTitle: "用 Prometheus、InfluxDB 与 Grafana 搭建家庭网络与智能家居监控大盘"
+keywords: ["家庭监控大盘", "Home Assistant", "Grafana", "Prometheus", "InfluxDB", "OpenWrt 监控"]
+description: "SRE 视角的家庭可观测性实践：基于树莓派 Home Assistant、OpenWrt Prometheus Exporter、InfluxDB 与 Grafana 采集局域网主机负载、公网延迟及全屋温湿度趋势。"
 ---
 
 周末突然想起许久前与朋友聊天，谈到他的家庭网络虽然是电信接入，但是质量堪忧总是时不时的“抽风”，最终却也不知是路由器还是宽带在捣鬼。

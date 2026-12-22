@@ -24,7 +24,7 @@
   {{- /* Keywords */ -}}
   {{- $kw := slice -}}
   {{- if .IsPage -}}
-    {{- range .Params.keywords -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- range .Keywords -}}{{- $kw = $kw | append . -}}{{- end -}}
     {{- range .Params.tags -}}{{- $kw = $kw | append . -}}{{- end -}}
     {{- range .Params.categories -}}{{- $kw = $kw | append . -}}{{- end -}}
     {{- range .Params.series -}}{{- $kw = $kw | append . -}}{{- end -}}
@@ -32,8 +32,8 @@
   {{- end -}}
   {{- if gt (len $kw) 0 -}}
     <meta name="keywords" content="{{ delimit $kw ", " }}" />
-  {{- else if .Params.keywords -}}
-    <meta name="keywords" content="{{ delimit .Params.keywords ", " }}" />
+  {{- else if .Keywords -}}
+    <meta name="keywords" content="{{ delimit .Keywords ", " }}" />
   {{- else if $.Site.Params.keywords -}}
     <meta name="keywords" content="{{ delimit $.Site.Params.keywords ", " }}" />
   {{- end -}}
@@ -138,7 +138,8 @@
   {{- end -}}
 
   {{- /* Additional SEO meta tags */ -}}
-  {{- $isNoindex := or (eq .Kind "404") .Params.noindex (in .RelPermalink "/series/paipai") (in .RelPermalink "/categories/%E6%B4%BE%E6%B4%BE") (in .RelPermalink "/categories/派派") -}}
+  {{- $isThinTag := and (eq .Kind "term") (eq .Data.Plural "tags") (lt (len .Pages) 3) -}}
+  {{- $isNoindex := or (eq .Kind "404") .Params.noindex $isThinTag (in .RelPermalink "/series/paipai") (in .RelPermalink "/categories/%E6%B4%BE%E6%B4%BE") (in .RelPermalink "/categories/派派") -}}
   {{- if eq .Kind "404" }}
   <meta name="robots" content="noindex, nofollow" />
   {{- else if $isNoindex }}

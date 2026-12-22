@@ -6,7 +6,9 @@ categories:
 - AI
 series:
 - ai_freshman
-description: "在家带娃快十个月，孩子叫出了第一声“mama”，世界似乎也发生了天翻地覆的变化。为了在新时代重新学习“编程”，尝试漫无目的地阅读感兴趣的文章并记录“编程小白”学习的过程。 1. Spec-Driven Development（SDD） 相比于一问一答的 vibe coding。"
+seoTitle: "Effective Harnesses for Long-Running Agents 精读笔记：架构设计与 SDD 对比"
+keywords: ["Effective Harnesses for Long-Running Agents", "Anthropic", "Long-Running Agents", "AI Agent Harness", "Spec-Driven Development"]
+description: "Notes on Anthropic's Effective Harnesses for Long-Running Agents: comparing Spec-Driven Development (SDD) with initializer/coding agent loops, feature_list.json state tracking, and atomic git commits. 长时间运行 AI Agent 的 Harness 架构精读。"
 ---
 
 ![](/images/blog/global/17712932866150.jpg)

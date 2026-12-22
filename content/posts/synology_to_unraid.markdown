@@ -3,7 +3,9 @@ title: "万兆 nas diy 搭建小记（Synology -> Unraid）"
 date: 2024-12-28T06:13:48+08:00
 categories:
 - 硬件
-description: "自从购买了 Mac Mini M4 PRO, 博主便寝食难安 :( 原因竟是选配了「万兆」网口，却无奈家中预铺的网线与群晖 DS220+ 都受限千兆，白白浪费着实令人焦虑。 近日更是被群晖硬盘“炒豆子”声音困扰，于是便着手打造一台心目中理想的万兆 nas 🤩 1."
+seoTitle: "从群晖迁移到 Unraid：静音万兆 DIY NAS 硬件选型、硬盘休眠与搭建实录"
+keywords: ["Unraid", "万兆 NAS", "DIY NAS", "群晖迁移 Unraid", "静音 NAS", "Mac mini 万兆"]
+description: "从群晖 DS220+ 升级 DIY 万兆 Unraid NAS 的完整改造记录：围绕机械硬盘静音休眠、NVMe 缓存加速、万兆网卡直连 Mac mini 与 Docker 存储池架构的软硬件踩坑总结。"
 ---
 
 自从购买了 Mac Mini M4 PRO, 博主便寝食难安 :(

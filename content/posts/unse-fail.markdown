@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "What to do after failing a course at UNSW(Especially for the IT 8543)"
-description: "Practical guide on what to do after failing a course at UNSW (especially Master of IT 8543): graduation impact, summer term options, overloading, and academic standing advice."
+seoTitle: "Failed a Course at UNSW? Academic Standing, Repeat Rules & Summer Term Guide"
+keywords: ["failing a course UNSW", "what happens if you fail a course UNSW", "UNSW academic standing", "UNSW Master of IT 8543", "overloading UNSW"]
+description: "What happens if you fail a course at UNSW (Master of IT 8543): repeat limits, academic standing rules, summer term catch-up, overloading options, and graduation planning."
 date: 2016-07-28 20:58:33
 comments: true
 tags: [unsw, fail]

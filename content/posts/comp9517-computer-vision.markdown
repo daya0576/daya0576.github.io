@@ -4,7 +4,9 @@ title: "COMP9517 Computer Vision 16s2"
 date: 2016-08-13 18:43:28
 comments: true
 tags: [unsw]
-description: "The second term of my master degree in unsw. This blog is sharing my experience of COMP9517 Computer Vision in 2016s2 Share your experience about"
+seoTitle: "UNSW COMP9517 Computer Vision Review: Labs, Group Project & Exam Notes"
+keywords: ["UNSW COMP9517", "Computer Vision UNSW", "COMP9517 review"]
+description: "Course review and weekly notes for UNSW COMP9517 Computer Vision: image processing fundamentals, feature detection labs, group vision project, and final exam preparation."
 ---
 
 

@@ -6,7 +6,9 @@ comments: true
 categories:
 - SRE
 - CAREER
-description: "下一份工作要开始做 SRE 了，准备看下Google 出的《Site Reliability Engineering》稍微准备一下。感觉写的还是挺不错的, 顺便这篇博客记录读后感(期望更多的是个人的一些思考和感悟)。 陆陆续续读了快两年。。突然想起一句话：人生的意义不在于某个时间点的状态。"
+seoTitle: "Google《Site Reliability Engineering》读书笔记：SLO、错误预算与事故复盘"
+keywords: ["Google SRE", "Site Reliability Engineering 读书笔记", "SLO", "Error Budget", "Postmortem 复盘"]
+description: "Google《Site Reliability Engineering》核心章节读书笔记与 SRE 工程实战思考：涵盖 SLO/SLI 与 Error Budget 错误预算、减少琐事（Toil）、监控告警设计、应急响应与无指责 Postmortem 事故复盘。"
 ---
 
 下一份工作要开始做 SRE 了，准备看下[Google 出的《Site Reliability Engineering》](http://landing.google.com/sre/book.html)稍微准备一下。感觉写的还是挺不错的, 顺便这篇博客记录读后感(期望更多的是个人的一些思考和感悟)。

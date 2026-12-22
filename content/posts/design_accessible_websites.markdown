@@ -4,7 +4,9 @@ date: 2025-03-23T09:46:36+08:00
 categories:
 - PYTHON
 - 开源
-description: "背景 I've also been looking for a habit tracker that just does habits. Closest I've found is Beaver Habit Tracker but its accessibility issues made"
+seoTitle: "Web 无障碍设计实战（WCAG & ARIA）：为开源 Web 应用适配屏幕阅读器与键盘导航"
+keywords: ["Web 无障碍设计", "Web Accessibility", "WCAG", "ARIA", "Screen Reader", "Beaver Habit Tracker"]
+description: "以开源习惯追踪应用 Beaver Habit Tracker 为例的 Web 无障碍（Accessibility）改造实践：详解视障与键盘用户浏览交互痛点、WCAG 核心原则、ARIA 语义标签、Skip Link 与 WAVE 检测工具。"
 ---
 
 # 背景

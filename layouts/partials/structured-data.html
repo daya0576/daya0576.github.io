@@ -88,7 +88,7 @@
 
 {{- if and .IsPage (ne .Section "about") (ne .RelPermalink "/about/") -}}
   {{- $kw := slice -}}
-  {{- range .Params.keywords -}}{{- $kw = $kw | append . -}}{{- end -}}
+  {{- range .Keywords -}}{{- $kw = $kw | append . -}}{{- end -}}
   {{- range .Params.tags -}}{{- $kw = $kw | append . -}}{{- end -}}
   {{- range .Params.categories -}}{{- $kw = $kw | append . -}}{{- end -}}
   {{- range .Params.series -}}{{- $kw = $kw | append . -}}{{- end -}}

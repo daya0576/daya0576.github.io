@@ -1,7 +1,9 @@
 ---
 layout: post
 title: "Henry's Feedback of UNSW COMP6714 16s2"
-description: "Course review, study notes, project tips, and final exam preparation experience for UNSW COMP6714 Information Retrieval and Web Search."
+seoTitle: "UNSW COMP6714 Review: Difficulty, Workload, Project & Final Exam Notes"
+keywords: ["UNSW COMP6714", "COMP6714 review", "how hard is COMP6714", "Information Retrieval and Web Search"]
+description: "Honest review of UNSW COMP6714 (Information Retrieval and Web Search): course difficulty, workload, weekly lecture notes, index compression project tips, and final exam revision summary."
 date: 2016-07-31 20:02:22
 comments: true
 tags: [unsw, comp6714]

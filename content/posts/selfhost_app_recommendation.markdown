@@ -4,7 +4,9 @@ date: 2025-06-07T13:52:51+08:00
 categories:
 - 硬件
 toc: true
-description: "自从失业后，博主逐步取消了所有的付费订阅服务，尽可能改用开源自托管服务（Self-Hosted）。 2025年6月 个人相册：Apple Photos -> Immich 虽然对苹果公司可靠性保持信心，但无法避免由于个人误操作导致的数据丢失。"
+seoTitle: "开源自托管（Self-Hosted）服务推荐清单：Immich、Navidrome、Vaultwarden 与 Unraid"
+keywords: ["Self-Hosted", "开源自托管", "Homelab", "Immich", "Navidrome", "Beaver Habit Tracker", "Unraid"]
+description: "个人 Homelab 替代付费订阅的开源自托管（Self-Hosted）主力服务清单与体验总结：涵盖 Immich 相册备份、Navidrome 音乐库、Beaver Habit Tracker、Vaultwarden、Beszel、Uptime Kuma 与 Kavita。"
 ---
 
 自从失业后，博主逐步取消了所有的付费订阅服务，尽可能改用开源自托管服务（Self-Hosted）。

@@ -7,7 +7,9 @@ categories:
 - Pi
 series:
 - Pi
-description: "OpenClaw runs a single embedded agent runtime derived from pi-mono. 在翻阅 OpenClaw 文档时，无意发现其 Agent Runtime 是基于 pi-mono 构建。"
+seoTitle: "Pi (pi-mono) 极简 AI Agent 架构解析：OpenClaw Runtime、树形会话与插件热重载"
+keywords: ["pi-mono", "OpenClaw", "Pi Agent", "Minimal Coding Agent", "Armin Ronacher"]
+description: "精读 Armin Ronacher《Pi: The Minimal Agent Within OpenClaw》与 badlogic/pi-mono 源码：解析不内置 MCP 与 Subagent 的极简 Coding Agent 设计、JSONL 树形会话持久化与 TypeScript 插件热重载机制。"
 ---
 
 > OpenClaw runs a single embedded agent runtime derived from pi-mono.

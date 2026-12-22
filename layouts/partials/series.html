@@ -1,0 +1,59 @@
+{{- $current := . -}}
+{{- $items := slice -}}
+{{- $seen := slice $current.RelPermalink -}}
+
+{{- with .Params.series -}}
+  {{- $seriesTax := index $.Site.Taxonomies.series (index . 0 | urlize) -}}
+  {{- with $seriesTax -}}
+    {{- range .Pages.ByDate.Reverse -}}
+      {{- $isPrivate := or .Params.noindex (in .RelPermalink "paipai") (in (.Params.series | default slice) "paipai") (in (.Params.categories | default slice) "派派") -}}
+      {{- if and (not $isPrivate) (not (in $seen .RelPermalink)) -}}
+        {{- $items = $items | append . -}}
+        {{- $seen = $seen | append .RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if lt (len $items) 3 -}}
+  {{- $curTags := $current.Params.tags | default slice -}}
+  {{- $curCats := $current.Params.categories | default slice -}}
+  {{- $allPosts := (where $.Site.RegularPages "Section" "posts").ByDate.Reverse -}}
+
+  {{- /* Pass 1: posts sharing both a tag and a category, or sharing a tag */ -}}
+  {{- if gt (len $curTags) 0 -}}
+    {{- range $allPosts -}}
+      {{- if lt (len $items) 3 -}}
+        {{- $isPrivate := or .Params.noindex (in .RelPermalink "paipai") (in (.Params.series | default slice) "paipai") (in (.Params.categories | default slice) "派派") -}}
+        {{- if and (not $isPrivate) (not (in $seen .RelPermalink)) (gt (len (intersect (.Params.tags | default slice) $curTags)) 0) -}}
+          {{- $items = $items | append . -}}
+          {{- $seen = $seen | append .RelPermalink -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- /* Pass 2: posts sharing a category */ -}}
+  {{- if and (lt (len $items) 3) (gt (len $curCats) 0) -}}
+    {{- range $allPosts -}}
+      {{- if lt (len $items) 3 -}}
+        {{- $isPrivate := or .Params.noindex (in .RelPermalink "paipai") (in (.Params.series | default slice) "paipai") (in (.Params.categories | default slice) "派派") -}}
+        {{- if and (not $isPrivate) (not (in $seen .RelPermalink)) (gt (len (intersect (.Params.categories | default slice) $curCats)) 0) -}}
+          {{- $items = $items | append . -}}
+          {{- $seen = $seen | append .RelPermalink -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if gt (len $items) 0 }}
+<section class="read-more" aria-labelledby="read-more-title">
+  <h2 id="read-more-title">Read more</h2>
+  <ul>
+    {{- range $items }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

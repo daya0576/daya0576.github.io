@@ -4,7 +4,9 @@ title: "GSOE9820 Project Management 16s2"
 date: 2016-08-11 11:30:39
 comments: true
 tags: [unsw]
-description: "The second term of my master degree in UNSW This blog is sharing my experience of GSOE9820 Project Management in 16s2 Share your experience about"
+seoTitle: "UNSW GSOE9820 Project Management Review: Quizzes, Group Work & Exam Tips"
+keywords: ["UNSW GSOE9820", "GSOE9820 review", "Engineering Project Management UNSW"]
+description: "Course review and study log for UNSW GSOE9820 Engineering Project Management: weekly lecture takeaways, online quizzes, group assignment workflow, and final exam preparation."
 ---
 
 The second term of my master degree in UNSW         

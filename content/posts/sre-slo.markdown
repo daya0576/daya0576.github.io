@@ -3,7 +3,9 @@ title: 重读 Google SLO 小记 | 智能告警之殇
 date: 2022-02-26 22:34:59
 categories:
 - SRE
-description: "the basic foundations of SRE include SLOs, monitoring, alerting, toil reduction, and simplicity. 最近学了个新的单词：cornerstone，而制定 SLOs，配置监控。"
+seoTitle: "Google SRE Workbook SLO 实践笔记：SLI 定义、错误预算与告警降噪"
+keywords: ["SRE SLO", "SLI", "Error Budget", "Google SRE Workbook", "告警降噪"]
+description: "重读《Google Site Reliability Workbook》SLO 章节的实战总结：如何定义与采集 SLI、制定合理的 SLO 与 Error Budget，以及为什么面向用户症状的消耗率告警优于盲目引入智能动态阈值。"
 ---
 
 > the basic foundations of SRE include **SLOs, monitoring, alerting**, toil reduction, and simplicity.

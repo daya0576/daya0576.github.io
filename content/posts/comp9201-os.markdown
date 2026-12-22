@@ -4,7 +4,9 @@ title: "COMP9201 Operating Systems 16s1"
 date: 2016-02-25 12:12:24
 comments: true
 tags: [unsw]
-description: "来unsw的第一个学期，选了四门课， 分别用四篇日志记录每门课程的心路历程。 这篇日志写的是 COMP9201 Operating Systems Write down your experience about this course in this url: 2016/02/25 ###"
+seoTitle: "UNSW COMP9201 Operating Systems Review: OS/161 Assignments & Exam Notes"
+keywords: ["UNSW COMP9201", "COMP3231", "Operating Systems UNSW", "OS/161"]
+description: "Semester-long course review and study log for UNSW COMP9201 / COMP3231 Operating Systems: OS/161 environment setup, GDB kernel debugging, virtual memory assignments, and final exam preparation."
 ---
 
 >来unsw的第一个学期，选了四门课，    
