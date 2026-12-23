@@ -37,6 +37,11 @@ The `nostyleplease` theme is mounted as a Git submodule at `themes/nostyleplease
 
 - Rain Effect on the About page: see `docs/features/rain-effect.md`.
 
+## GPS privacy
+
+- Before every push or deployment, check the actual outgoing media for GPS metadata. Never bypass the check or publish on a failed/incomplete scan. See `.pi/skills/zblog-gps/SKILL.md`.
+- On each clone install Python 3 and ExifTool, review any existing hooks, and enable the tracked hook with `git config --local core.hooksPath .githooks`. Git does not activate hooks on clone.
+
 ## Content Conventions
 
 - For YouTube embeds, wrap the iframe in `<div class="video-wrapper">...</div>` and omit inline `width`/`height`; the responsive CSS lives in `themes/nostyleplease/assets/css/main.scss`.

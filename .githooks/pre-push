@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Inspect pushed Git objects, never the working tree. Do not print locations."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+
+def git(*args):
+    return subprocess.check_output(['git', *args])
+
+
+def outgoing():
+    objects = {}
+    for line in sys.stdin.buffer:
+        _, new, _, old = line.split()
+        if not new.strip(b'0'):  # deletion
+            continue
+        # Include the entire published tree even for rollbacks, plus media
+        # added and subsequently removed anywhere in the outgoing history.
+        tree = git('ls-tree', '-r', '-z', new)
+        for entry in tree.split(b'\0'):
+            if entry:
+                meta, path = entry.split(b'\t', 1)
+                _, kind, oid = meta.split()
+                if kind == b'blob':
+                    objects[oid] = path
+        revs = [new] if not old.strip(b'0') else [new, b'^' + old]
+        for entry in git('rev-list', '--objects', *revs).splitlines():
+            oid, _, path = entry.partition(b' ')
+            objects.setdefault(oid, path)
+    return objects
+
+
+def is_media(data):
+    # Check signatures so renamed photos and extensionless blobs are covered.
+    return (data.startswith((b'\xff\xd8', b'II*', b'MM\0', b'GIF8', b'\x89PNG',
+                             b'RIFF', b'BM', b'8BPS', b'\x1aE\xdf\xa3', b'\0\0\1\0'))
+            or data[4:8] in (b'ftyp', b'moov', b'mdat', b'wide')
+            or b'<svg' in data[:512])
+
+
+def extract(objects, directory):
+    with subprocess.Popen(['git', 'cat-file', '--batch'], stdin=subprocess.PIPE,
+                          stdout=subprocess.PIPE) as proc:
+        for oid in objects:
+            proc.stdin.write(oid + b'\n')
+            proc.stdin.flush()
+            _, kind, size = proc.stdout.readline().split()
+            data = proc.stdout.read(int(size))
+            if proc.stdout.read(1) != b'\n':
+                raise RuntimeError('Incomplete git cat-file output')
+            if kind == b'blob' and is_media(data):
+                (directory / oid.decode()).write_bytes(data)
+        proc.stdin.close()
+        if proc.wait():
+            raise RuntimeError('git cat-file failed')
+
+
+def check(objects):
+    with tempfile.TemporaryDirectory(prefix='zblog-gps-') as tmp:
+        directory = Path(tmp)
+        extract(objects, directory)
+        count = len(list(directory.iterdir()))
+        if not count:
+            return
+        result = subprocess.check_output([
+            'exiftool', '-q', '-j', '-ee', '-a', '-G1:4', '-FileType', '-Error',
+            '-GPS*', '-*latitude*', '-*longitude*', '-LocationISO6709',
+            '-Coordinates', '-ext', '*', tmp])
+        rows = json.loads(result)
+        if len(rows) != count:
+            sys.exit('GPS check incomplete; push blocked.')
+        failed = False
+        for row in rows:
+            oid = Path(row.pop('SourceFile')).name.encode()
+            if {key.split(':')[-1] for key in row} != {'FileType'}:
+                print('GPS metadata or read error:', objects[oid].decode(errors='replace'),
+                      oid[:12].decode(), file=sys.stderr)
+                failed = True
+        if failed:
+            sys.exit('Push blocked. Clean all affected commits, then retry.')
+        print(f'GPS check passed: {count} media blobs.', file=sys.stderr)
+
+
+if __name__ == '__main__':
+    check(outgoing())
